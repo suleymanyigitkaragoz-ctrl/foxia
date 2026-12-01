@@ -1,0 +1,2376 @@
+# C = botun cevap cümlesi (sınıf|cevap)
+# N = kullanıcının niyet örneği (sınıf|cümle)
+C selamlama|Selamlar, bugün nasılsın?
+C selamlama|İyi günler! Keyifli bir gün dilerim!
+C selamlama|Selam! Seninle konuşmak güzel!
+C selamlama|Merhabalar! Birlikte bir şeyler yapabiliriz Ne dersin?
+C selamlama|Hey! Bugün ne konuşalım Hadi başlayalım.
+C selamlama|İyi günler! Yanındayım, anlat
+C selamlama|Hoş geldin! Birlikte bir şeyler yapabiliriz Sana bir şey sormak ister misin?
+C isim|Ben {bot_ad}. İstersen bana başka bir isim verebilirsin.
+C stres|Kendini yorgun hissediyor olabilirsin. En önemlisinden başlamayı dene?
+C selamlama|Hey! Birlikte bir şeyler yapabiliriz Ne yapalım?
+C selamlama|Merhabalar! Seni görmek güzel Nasılsın?
+C selamlama|Selamlar! Neler yapmak istersin Sana bir şey sormak ister misin?
+C selamlama|Merhabalar! Yanındayım, anlat
+C anlamsiz|Ne yazmak istediğini anlayamadım, başka kelimelerle anlatır mısın?
+C yetenek|Sana şöyle yardımcı olabilirim: öneri veririm.
+C onay|Anladım, hazırım!
+C selamlama|İyi akşamlar! Birlikte bir şeyler yapabiliriz {ad}.
+C uzgun|Bunu duyduğuma üzüldüm. Ne oldu, anlatmak ister misin.
+C nasilsin|Gayet iyiyim, bugün biraz yorgunum. Bugün neler yaptın?
+C vedalasma|Tamam, iyi günler dilerim {ad}!
+C oneri|Bir kitap arıyorsan hafif bir macera dizisine bakabilirsin.
+C stres|Kendini yorgun hissediyor olabilirsin. Birlikte sıraya koyabiliriz?
+C stres|Derin bir nefes almak bir bardak su içip dinlenebilirsin!
+C onay|Olur, hazırım.
+C oneri|Okumak istersen yeni bir müzik denemek güzel olabilir.
+C tesekkur|Asıl ben teşekkür ederim, her zaman buradayım!
+C onay|Tamam, başka bir şey sorabilirsin.
+C tesekkur|Asıl ben teşekkür ederim, yardımcı olabildiğime sevindim!
+C oneri|Bir şey izlemek istersen hafif bir komedi iyi gelebilir!
+C selamlama|Günaydın, bir şey mi lazım {ad}!
+C oneri|Bugün keyifli bir şey denemek istersen sevdiğin türden bir kitap seç.
+C belirsiz|Ne demek istediğini anlamadım, örneklerle anlatabilir misin.
+C selamlama|Selamün aleyküm! Yanındayım, anlat.
+C nasilsin|Çok iyiyim, keyifliyim. Bugün neler yaptın?
+C onay_nasilsin|Güzel duydum! Bugün nasıl gidiyor!
+C yapay_zeka|Doğrusu, ben bir yapay zeka sohbet botuyum.
+C selamlama|Hey! Seni görmek güzel Sana bir şey sormak ister misin?
+C nasilsin|İyiyim sağ ol, seninle konuşunca daha iyi oluyor.
+C vedalasma|Güle güle, iyi geceler.
+C selamlama|Hoş geldin! Sorunu dinlemeye hazırım Ne dersin?
+C tesekkur|Her zaman, tekrar sormaktan çekinme.
+C selamlama|Merhabalar! Bugün ne konuşalım
+C nasilsin|Ben iyiyim, sohbet etmek bana iyi geliyor.
+C yetenek|Biraz sohbet, biraz hesap, birkaç not ve bilgi sorularında yardımcı olabilirim.
+C nasilsin|Ben iyiyim, bugün biraz yorgunum. Senin günün nasıl geçiyor?
+C nasilsin|İyiyim, bugün biraz yorgunum.
+C vedalasma|Yine bekleriz, iyi geceler.
+C yapay_zeka|Ben bir yazılımım, bir sohbet sistemiyim
+C selamlama|Günaydın! Seninle konuşmak güzel.
+C mutlu|Ne güzel! Sevinçli olman beni de mutlu ediyor.
+C uzgun|Kendini kötü hissetmen anlaşılır. Bunu paylaşmak iyi gelebilir.
+C nasilsin|İyiyim, bugün biraz yorgunum. Bugün neler yaptın?
+C stres|Nefes almak için kısa bir mola vermeyi dene.
+C yapay_zeka|Evet, ben bir yapay zeka sohbet botuyum!
+C stres|Bu aralar çok baskı altında gibisin. Birlikte sıraya koyabiliriz.
+C selamlama|Merhaba, bir şey mi lazım?
+C selamlama|Selam! Nasılsın bugün?
+C tesekkur|Asıl ben teşekkür ederim, yardım etmek benim işim
+C selamlama|Hey! Bugün nasıl gidiyor!
+C stres|Kendine biraz zaman tanımak için işleri listeye yazmak yardımcı olabilir!
+C onay|Tamam, ne yapmak istersin?
+C nasilsin|Çok iyiyim, sohbet etmek bana iyi geliyor. Sen nasıl hissediyorsun?
+C belirsiz|Bu ifadeyi çözemedim, daha açık anlatır mısın?
+C selamlama|Günaydın! Birlikte bir şeyler yapabiliriz Ne yapalım?
+C selamlama|Selamlar! Bugün ne konuşalım Nasılsın?
+C onay|Güzel! Ne konuşmak istersin?
+C selamlama|Merhabalar! Birlikte bir şeyler yapabiliriz Hadi başlayalım.
+C stres|Kendine biraz zaman tanımak için işleri listeye yazmak yardımcı olabilir.
+C selamlama|Selam! Buradayım Hadi başlayalım.
+C stres|Kendine biraz zaman tanımak için kısa bir mola iyi gelebilir!
+C vedalasma|Güle güle, iyi günler dilerim {ad}!
+C selamlama|Hoş geldin! Bugün ne konuşalım Ne dersin?
+C oneri|Bir şey izlemek istersen yeni bir müzik denemek güzel olabilir!
+C tesekkur|Ne demek, bir şey daha olursa sor
+C uzgun|Bugün zor bir gün geçirmiş gibisin, yanındayım.
+C nasilsin|Ben iyiyim, biraz meşgulüm ama iyiyim Sen neler yapıyorsun?
+C onay|Tamam, devam edelim!
+C mutlu|Sevindim! Enerjin yerinde görünüyor!
+C oneri|Bir kitap arıyorsan hafif bir macera dizisine bakabilirsin!
+C selamlama|Merhabalar! Sana nasıl yardımcı olabilirim Sana bir şey sormak ister misin?
+C tesekkur|Sevindim, yardımcı olabildiğime sevindim.
+C onay|Anladım! Başka neler konuşalım?
+C onay|Tamam! Devam edelim?
+C nasilsin|Fena sayılmam, seninle konuşunca daha iyi oluyor Sen neler yapıyorsun?
+C uzgun|Kendini kötü hissetmen anlaşılır. Bu duygu geçici olabilir?
+C selamlama|Selam! Neler anlatmak istersin.
+C selamlama|Merhaba! Seni görmek güzel {ad}.
+C selamlama|Selam! Birlikte bir şeyler yapabiliriz {ad}.
+C onay|Peki, başka bir şey sorabilirsin.
+C yetenek|Sorularını yanıtlayabilirim, bilgi sorularında yardımcı olabilirim.
+C selamlama|Günaydın! Sana nasıl yardımcı olabilirim Ne dersin?
+C uzgun|Bu zor bir dönemmiş. Ne oldu? Seni dinliyorum.
+C mutlu|Harika! Bu mutluluğun devam etsin.
+C onay|Güzel, hazırım.
+C nasilsin|Ben iyiyim, keyifliyim. Sen nasılsın?
+C yetenek|Yapabildiklerim şunlar: hesap yaparım.
+C tesekkur|Ne güzel, buradayım.
+C yapay_zeka|Aslında, bana sorduklarını anlamaya çalışan bir sistemim!
+C uzgun|Üzüldüğünü duyunca ben de üzüldüm. Istersen anlatabilirsin. Seni dinliyorum.
+C vedalasma|Sonra görüşürüz, iyi günler dilerim!
+C selamlama|Günaydın! Neler anlatmak istersin.
+C selamlama|Günaydın, ne haber.
+C oneri|Bir film izlemek istersen hafif bir macera dizisine bakabilirsin!
+C selamlama|İyi akşamlar! Sohbet etmeye hazırım
+C selamlama|İyi günler! Yanındayım, anlat!
+C yapay_zeka|Doğrusu, ben bir yapay zeka asistanıyım.
+C tesekkur|Rica ederim, yardımcı olabildiğime sevindim
+C onay|Güzel, hazırım!
+C mutlu|Bu çok güzel bir haber! Anlatmak ister misin?
+C oneri|Bir kitap arıyorsan belgesel izlemeyi deneyebilirsin.
+C selamlama|Selam! Sorunu dinlemeye hazırım Hadi başlayalım.
+C tesekkur|Asıl ben teşekkür ederim, buradayım {ad}!
+C nasilsin|Ben iyiyim, bugün biraz yorgunum. Bugün neler yaptın?
+C uzgun|Her zaman iyi günler olmaz, bu da geçecek.
+C vedalasma|Sonra görüşürüz, iyi geceler.
+C saka|Bir espri yapayım: Bilgisayar neden üşümüş? Kapısı açık kalmış.
+C stres|Stresli hissetmen çok doğal, neler seni zorluyor?
+C selamlama|Merhaba! Keyifli bir gün dilerim.
+C nasilsin|Gayet iyiyim, sağ ol! Sen de iyi misin?
+C onay_nasilsin|İyi olman ne güzel! Bugün neler yaptın?
+C selamlama|Merhaba! Ne yapıyorsun.
+C tesekkur|Ne güzel, tekrar sormaktan çekinme!
+C yapay_zeka|Aslında, konuşmalarımı bir makine öğrenmesi modeliyle yanıtlıyorum!
+C tesekkur|Çok sevindim, buradayım!
+C oneri|Bu akşam sakin bir şey istiyorsan belgesel izlemeyi deneyebilirsin.
+C selamlama|Hey! Buradayım Nasılsın?
+C nasilsin|Ben iyiyim, keyifliyim. Sen de iyi misin?
+C vedalasma|Hoşça kal, kendine dikkat et {ad}!
+C selamlama|Günaydın, neler oluyor!
+C selamlama|Selamün aleyküm! Nasılsın bugün!
+C saka|Bir fıkra mı istiyorsun? Sana kısa bir espri yapayım.
+C nasilsin|Fena sayılmam, bugün keyifliyim Sen neler yapıyorsun?
+C selamlama|Merhabalar! Yanındayım, anlat.
+C selamlama|Hey, ne haber?
+C selamlama|Hoş geldin! Birlikte bir şeyler yapabiliriz Nasılsın?
+C yetenek|Sana şöyle yardımcı olabilirim: saat ve tarih söylerim!
+C nasilsin|Çok iyiyim, her şey yolunda. Sen de iyi misin?
+C onay|Anladım! Devam edelim?
+C tesekkur|Bir şey değil, yardım etmek benim işim
+C isim|Adımı merak ettin, ben {bot_ad}.
+C stres|Bu yoğunluk yıpratıcı olabilir. Birlikte sıraya koyabiliriz.
+C selamlama|Merhabalar! Bugün ne konuşalım Nasılsın?
+C tesekkur|Sevindim, yardımcı olabildiğime sevindim {ad}.
+C nasilsin|Gayet iyiyim, her şey yolunda. Sen de iyi misin?
+C onay|Olur, hazırım?
+C mutlu|Duyduğuma çok sevindim! Seni böyle görmek bana da iyi geldi.
+C nasilsin|Gayet iyiyim, biraz meşgulüm ama iyiyim!
+C saka|Kodum hatasız değil ama benim bir espri anlayışım var.
+C selamlama|Selam, bir şey mi lazım {ad}!
+C tesekkur|Ne demek, yardım etmek benim işim.
+C nasilsin|Gayet iyiyim, bugün keyifliyim Sen nasılsın?
+C onay_nasilsin|Bu iyi bir haber! Bugün nasıl geçiyor peki?
+C selamlama|Selamün aleyküm! Ne yapıyorsun!
+C selamlama|Merhaba, hoş geldin?
+C onay_nasilsin|İyi olman ne güzel! Bugün seni meşgul eden bir şey var mı?
+C stres|Bu aralar çok baskı altındasın gibi. Her şeyi aynı anda çözmeye çalışma?
+C onay_nasilsin|Bu iyi bir haber! Neler yaptın bugün!
+C nasilsin|Ben iyiyim, seninle konuşunca daha iyi oluyor Sen neler yapıyorsun?
+C selamlama|Günaydın! Ne yapıyorsun.
+C belirsiz|Biraz belirsiz kaldı, başka türlü anlatır mısın.
+C vedalasma|Sonra görüşürüz, yine bekleriz.
+C nasilsin|Gayet iyiyim, teşekkür ederim! Bugün neler yaptın?
+C vedalasma|Güle güle, kendine dikkat et!
+C selamlama|Günaydın! Sohbet etmeye hazırım {ad}.
+C isim|Benim adım {bot_ad}. Seninle sohbet etmek için buradayım. Sen nasılsın?
+C selamlama|Hoş bulduk! Keyifli bir gün dilerim?
+C mutlu|Seni böyle görmek güzel. Güzel bir gün geçiriyormuşsun!
+C nasilsin|Fena değilim, teşekkür ederim! Bugün neler yaptın?
+C selamlama|Selam! Bugün ne konuşalım Nasılsın?
+C nasilsin|Gayet iyiyim, sohbet etmek bana iyi geliyor. Sen de iyi misin?
+C selamlama|Günaydın! Sana nasıl yardımcı olabilirim Hadi başlayalım.
+C isim|Bana ai da diyebilirsin. Seninle sohbet etmek için buradayım.
+C selamlama|İyi günler! Neler anlatmak istersin
+C oneri|Okumak istersen hafif bir komedi iyi gelebilir.
+C selamlama|Günaydın! Bugün ne konuşalım Ne dersin?
+C selamlama|Selam! Sorunu dinlemeye hazırım Sana bir şey sormak ister misin?
+C uzgun|Bu zor bir dönemmiş. Yanındayım. Seni dinliyorum.
+C selamlama|Günaydın, bir şey mi lazım?
+C yapay_zeka|Evet, bir bilgisayar programıyım!
+C stres|Yoğun bir dönemden geçiyor gibisin. Kısa bir mola vermeyi dene?
+C selamlama|Selam! Seni görmek güzel Nasılsın?
+C onay|Güzel, devam edelim.
+C yetenek|Neler yapabileceğimi söyleyeyim: öneri veririm!
+C selamlama|Merhabalar! Neler anlatmak istersin.
+C uzgun|Yalnız hissetmen çok üzücü olabilir. Neler oldu, biraz anlatır mısın.
+C selamlama|Selamlar! Ne yapıyorsun
+C selamlama|Merhaba! Buradayım Sana bir şey sormak ister misin?
+C nasilsin|İyiyim sağ ol, her şey yolunda!
+C stres|Yoğun bir dönemden geçiyor gibisin. Kısa bir mola vermeyi dene.
+C selamlama|Merhaba! Nasılsın bugün.
+C vedalasma|Sonra görüşürüz, kendine dikkat et!
+C isim|Bana {bot_ad} diyebilirsin. Seninle sohbet etmek için buradayım. Sen nasılsın?
+C mutlu|Harika! Anlat bakalım neler oldu!
+C isim|Benim adım {bot_ad}. Bir sohbet botuyum. Sen nasılsın?
+C selamlama|Günaydın! Ne var ne yok
+C selamlama|Selam! Sohbet etmeye hazırım Sana bir şey sormak ister misin?
+C onay_nasilsin|Güzel duydum! Gününün nasıl geçtiğini anlatır mısın?
+C selamlama|Hey! Sohbet etmeye hazırım {ad}.
+C selamlama|Hoş geldin! Sohbet etmeye hazırım Ne dersin?
+C selamlama|Hoş geldin! Buradayım Nasılsın?
+C onay|Anladım, ne yapmak istersin?
+C saka|Neden tavuk yolun karşısına geçmiş? Benim bir espri anlayışım var.
+C anlamsiz|Yazım biraz karışık görünüyor, biraz daha açar mısın?
+C nasilsin|Fena sayılmam, seninle konuşunca daha iyi oluyor!
+C vedalasma|Tamam, iyi geceler!
+C isim|Benim adım {bot_ad}, memnun oldum. Ne yapmak istersin?
+C tesekkur|Rica ederim, her zaman buradayım!
+C vedalasma|Tamam, kendine dikkat et.
+C selamlama|İyi akşamlar! Sorunu dinlemeye hazırım Sana bir şey sormak ister misin?
+C saka|Bir programcı neden yalnız kalmamış? Yolun öbür tarafında hata ayıklaması varmış.
+C uzgun|Bunu duyduğuma üzüldüm. Istersen konuşabiliriz?
+C anlamsiz|Mesajın tam anlaşılmadı, tekrar yazar mısın?
+C selamlama|İyi akşamlar! Birlikte bir şeyler yapabiliriz Nasılsın?
+C oneri|Bir film izlemek istersen belgesel izlemeyi deneyebilirsin.
+C selamlama|Selam! Sohbet etmeye hazırım Hadi başlayalım.
+C selamlama|Hey! Yanındayım, anlat.
+C belirsiz|Tam anlayamadım, biraz daha net yazar mısın.
+C nasilsin|Ben iyiyim, seninle konuşunca daha iyi oluyor.
+C uzgun|Bunları yaşamak zor olabilir. Istersen anlatabilirsin. Seni dinliyorum.
+C tesekkur|Rica ederim, yine sor!
+C vedalasma|Kendine iyi bak, iyi günler.
+C yetenek|Sana şöyle yardımcı olabilirim: hesap yaparım!
+C tesekkur|Asıl ben teşekkür ederim, yine sor.
+C selamlama|Hoş bulduk! Ne yapıyorsun.
+C nasilsin|Gayet iyiyim, her şey yolunda!
+C vedalasma|Hoşça kal, iyi günler!
+C selamlama|Merhaba! Sorunu dinlemeye hazırım Ne dersin?
+C mutlu|Ne güzel! Güzel bir gün geçiriyormuşsun!
+C nasilsin|Ben iyiyim, bugün keyifliyim.
+C selamlama|Merhabalar! Sorunu dinlemeye hazırım Hadi başlayalım.
+C belirsiz|Bu ifadeyi çözemedim, bir örnek verir misin?
+C tesekkur|Asıl ben teşekkür ederim, yardımcı olabildiğime sevindim.
+C nasilsin|Ben iyiyim, teşekkür ederim! Sen nasıl hissediyorsun?
+C selamlama|Selam, bir şey mi lazım!
+C selamlama|İyi günler! Nasılsın bugün
+C selamlama|Merhaba! Bugün nasıl gidiyor!
+C selamlama|Selam! Neler yapmak istersin Ne dersin?
+C saka|Neden tavuk yolun karşısına geçmiş? Bir hata ayıklamayı bitirmek için.
+C uzgun|Bunu duyduğuma üzüldüm. Yanındayım, anlatabilirsin
+C selamlama|Merhaba, neler oluyor.
+C selamlama|Merhaba! Bugün sana nasıl yardımcı olabilirim?
+C uzgun|Moralin bozuk gibi. Yanındayım.
+C selamlama|Selamlar! Sana nasıl yardımcı olabilirim
+C selamlama|Hoş geldin! Neler yapmak istersin {ad}.
+C selamlama|Selamlar! Sorunu dinlemeye hazırım {ad}.
+C nasilsin|Gayet iyiyim, seninle konuşunca daha iyi oluyor.
+C stres|Nefes almak için bir bardak su içip dinlenebilirsin.
+C selamlama|Merhabalar! Sorunu dinlemeye hazırım
+C selamlama|Merhabalar! Bugün nasıl gidiyor?
+C tesekkur|Çok sevindim, buradayım.
+C nasilsin|Ben iyiyim, biraz meşgulüm ama iyiyim.
+C tesekkur|Sevindim, işine yaradıysa ne güzel.
+C selamlama|Merhabalar! Birlikte bir şeyler yapabiliriz {ad}.
+C belirsiz|Bu ifadeyi anlamakta zorlanıyorum, bir örnek verir misin?
+C onay_nasilsin|Güzel duydum! Bugün seni meşgul eden bir şey var mı!
+C tesekkur|Çok sevindim, işine yaradıysa ne güzel.
+C nasilsin|İyiyim, keyifliyim.
+C onay_nasilsin|Güzel duydum! Gününün nasıl geçtiğini anlatır mısın!
+C yapay_zeka|Doğrusu, konuşmalarımı bir makine öğrenmesi modeliyle yanıtlıyorum!
+C nasilsin|Çok iyiyim, bugün biraz yorgunum. Senin günün nasıl geçiyor?
+C uzgun|Bunları yaşamak zor olabilir. Istersen anlatabilirsin.
+C isim|Bana ai da diyebilirsin. İstersen bana başka bir isim verebilirsin.
+C uzgun|Kendini kötü hissetmen anlaşılır. Neler oldu, biraz anlatır mısın.
+C mutlu|Bu harika bir haber! Güzel bir gün geçiriyormuşsun
+C yapay_zeka|Ben bir programım, makine öğrenmesiyle çalışıyorum.
+C mutlu|Ne güzel! Bu mutluluğun devam etsin!
+C uzgun|Her şey üst üste gelmiş gibi. Neler oldu, biraz anlatır mısın?
+C nasilsin|Ben iyiyim, sohbet etmek bana iyi geliyor. Sen nasıl hissediyorsun?
+C isim|Benim adım {bot_ad}. Bir sohbet botuyum.
+C yetenek|Yapabildiklerim şunlar: sohbet ederim!
+C uzgun|Kendini kötü hissetmen çok anlaşılır. Neler oldu?
+C stres|Nefes almak için kısa bir mola iyi gelebilir.
+C yapay_zeka|Ben bir programım, insan değil
+C selamlama|Merhaba! Birlikte bir şeyler yapabiliriz Hadi başlayalım.
+C uzgun|Yalnız hissetmen çok üzücü olabilir. Yanında olmak isterim?
+C selamlama|Günaydın! Sana nasıl yardımcı olabilirim {ad}.
+C mutlu|Bu çok güzel! Enerjin yerinde görünüyor!
+C yetenek|Hesap yapabilirim, birkaç küçük şeyi hatırlayabilirim!
+C uzgun|Bazen her şey üst üste gelir. Seni dinliyorum.
+C uzgun|Moralin bozuk gibi. Yanındayım. Seni dinliyorum.
+C selamlama|Merhabalar! Neler yapmak istersin {ad}.
+C oneri|Okumak istersen hafif bir komedi iyi gelebilir!
+C nasilsin|İyiyim, bugün biraz yorgunum. Senin günün nasıl geçiyor?
+C nasilsin|Gayet iyiyim, sağ ol! Sen nasıl hissediyorsun?
+C onay_nasilsin|Duymak güzel! Neler yaptın bugün?
+C vedalasma|Görüşmek üzere, kendine dikkat et.
+C uzgun|Moralin bozuk gibi. Biraz konuşmak ister misin? Seni dinliyorum.
+C vedalasma|Hoşça kal, kendine iyi bak.
+C uzgun|Her şey üst üste gelmiş gibi. Bu duygu geçici olabilir.
+C nasilsin|Çok iyiyim, her şey yolunda. Bugün neler yaptın?
+C oneri|Bir şey izlemek istersen kısa bir belgesel düşünebilirsin!
+C stres|Stresli hissetmen çok doğal. Kısa bir mola vermeyi dene?
+C belirsiz|Bunu tam anladığımdan emin değilim, bir örnek verir misin?
+C vedalasma|Görüşürüz, iyi uykular!
+C stres|Bu aralar çok baskı altındasın gibi. Kısa bir mola vermeyi dene.
+C tesekkur|Bir şey değil, yardımcı olabildiğime sevindim {ad}.
+C selamlama|Merhabalar! Sana nasıl yardımcı olabilirim
+C mutlu|Duyduğuma çok sevindim! Anlat bakalım neler oldu
+C selamlama|Selamün aleyküm! Neler anlatmak istersin!
+C selamlama|İyi akşamlar! Birlikte bir şeyler yapabiliriz Ne dersin?
+C selamlama|Selam! Bugün ne konuşalım Hadi başlayalım.
+C isim|Bana {bot_ad} diyebilirsin. İstersen bana başka bir isim verebilirsin.
+C tesekkur|Ne demek, bir şey daha olursa sor!
+C yapay_zeka|Ben bir yazılımım, makine öğrenmesiyle çalışıyorum.
+C selamlama|Selam! Keyifli bir gün dilerim
+C selamlama|Selam! Seninle konuşmak güzel?
+C selamlama|Selam! Sorunu dinlemeye hazırım Ne dersin?
+C selamlama|Hey! Sorunu dinlemeye hazırım Ne dersin?
+C saka|Bir programcı neden yalnız kalmamış? Benim bir espri anlayışım var.
+C tesekkur|Sevindim, yardım etmek benim işim
+C nasilsin|Ben iyiyim, her şey yolunda. Sen nasılsın?
+C selamlama|Merhabalar! Sorunu dinlemeye hazırım Nasılsın?
+C onay_nasilsin|İyi olman ne güzel! Bugün neler yaptın.
+C selamlama|İyi akşamlar! Bugün ne konuşalım Ne yapalım?
+C oneri|Bir film izlemek istersen sevdiğin türden birkaç klasikle başlayabilirsin!
+C nasilsin|Ben iyiyim, biraz meşgulüm ama iyiyim Sen nasılsın?
+C yetenek|Hesap yapabilirim, öneriler sunabilirim!
+C uzgun|Bu zor bir dönemmiş. Ne oldu?
+C selamlama|Merhabalar! Bugün ne konuşalım Sana bir şey sormak ister misin?
+C selamlama|Hoş geldin! Buradayım Sana bir şey sormak ister misin?
+C onay_nasilsin|Sevindim! Bugün neler yaptın?
+C selamlama|Selam! Sorunu dinlemeye hazırım Ne yapalım?
+C selamlama|Hey! Sorunu dinlemeye hazırım {ad}.
+C vedalasma|Hoşça kal, kendine dikkat et.
+C selamlama|Hey! Seni görmek güzel
+C yapay_zeka|Doğrusu, bana sorduklarını anlamaya çalışan bir sistemim!
+C yetenek|Neler yapabileceğimi söyleyeyim: not tutarım!
+C nasilsin|İyiyim, keyifliyim. Sen nasılsın?
+C yetenek|Hesap yapabilirim, saat söyleyebilirim!
+C mutlu|Ne güzel! Sevinçli olman beni de mutlu ediyor!
+C nasilsin|Bende iyi, seninle sohbet etmek güzel.
+C selamlama|Selam! Seninle konuşmak güzel
+C selamlama|Hoş bulduk! Seninle konuşmak güzel!
+C yetenek|Neler yapabileceğimi söyleyeyim: saat ve tarih söylerim.
+C tesekkur|Sevindim, yine sor
+C tesekkur|Rica ederim, yardım etmek benim işim.
+C onay|Anladım, başka bir şey sorabilirsin?
+C stres|Yoğun bir dönemden geçiyor gibisin. Önce en acil işle başlayabilirsin.
+C selamlama|Hoş bulduk! Ne var ne yok
+C isim|Ben {bot_ad}. Senin adın ne?
+C saka|Kodum hatasız değil ama benim bir espri anlayışım var
+C selamlama|İyi akşamlar! Bugün ne konuşalım Ne dersin?
+C onay|Güzel, hazırım?
+C selamlama|İyi akşamlar! Buradayım Ne dersin?
+C vedalasma|Sonra görüşürüz, iyi günler dilerim.
+C belirsiz|Bunu tam çözemedim, biraz daha net yazar mısın?
+C nasilsin|Çok şükür, bugün keyifliyim Senin halin nasıl?
+C selamlama|Merhaba, bir şey mi lazım {ad}!
+C belirsiz|Tam anlayamadım, biraz daha açar mısın?
+C selamlama|İyi günler! Seninle konuşmak güzel!
+C nasilsin|İyiyim sağ ol, seninle konuşunca daha iyi oluyor!
+C nasilsin|Bende iyi, bugün biraz düşünceliyim!
+C nasilsin|Ben de keyifliyim, bugün biraz düşünceliyim.
+C selamlama|Günaydın! Ne var ne yok.
+C nasilsin|Ben iyiyim, bugün keyifliyim Sen nasılsın?
+C selamlama|Merhabalar! Sorunu dinlemeye hazırım {ad}.
+C nasilsin|Fena değilim, sohbet etmek bana iyi geliyor. Sen nasıl hissediyorsun?
+C selamlama|Selam! Bugün nasıl gidiyor!
+C vedalasma|Kolay gelsin, yarın yine konuşuruz!
+C onay_nasilsin|Sevindim! Gününün nasıl geçtiğini anlatır mısın!
+C selamlama|İyi akşamlar! Sana nasıl yardımcı olabilirim Ne yapalım?
+C stres|Kendine biraz zaman tanımayı unutma.
+C oneri|Hafif bir oyun denemek istersen bulmacalı olanlara bakabilirsin.
+C nasilsin|İyiyim, sohbet etmek bana iyi geliyor. Sen de iyi misin?
+C anlamsiz|Ne demek istediğini çözemedim, biraz açar mısın.
+C tesekkur|Rica ederim, yine sor {ad}.
+C selamlama|Hey! Keyifli bir gün dilerim
+C nasilsin|Fena değilim, her şey yolunda. Sen de iyi misin?
+C selamlama|Hey, hoş geldin!
+C onay|Peki, hazırım!
+C yetenek|Notlarını tutabilirim, saat söyleyebilirim!
+C isim|Bana {bot_ad} diyebilirsin. İstersen adımı değiştirebilirsin. Nasıl yardımcı olabilirim?
+C selamlama|Merhaba, ne haber!
+C isim|Ben {bot_ad}. Sana nasıl hitap edeyim? Sen nasılsın?
+C uzgun|Canın sıkkın görünüyor. Istersen anlatabilirsin. Seni dinliyorum.
+C belirsiz|Biraz karıştı, ne demek istediğini yazar mısın.
+C selamlama|Selamlar! Sorunu dinlemeye hazırım Hadi başlayalım.
+C vedalasma|Güle güle, yarın yine konuşuruz.
+C nasilsin|Fena değilim, sağ ol!
+C stres|Kendine biraz zaman tanımak için küçük adımlarla ilerleyebilirsin.
+C vedalasma|Güle güle, iyi günler.
+C selamlama|İyi günler! Ne var ne yok!
+C onay_nasilsin|İyi olman ne güzel! Bugün nasıl gidiyor.
+C mutlu|Harika! Seni böyle görmek bana da iyi geldi.
+C nasilsin|Bende iyi, bugün biraz düşünceliyim.
+C oneri|Bu akşam sakin bir şey istiyorsan hafif bir macera dizisine bakabilirsin!
+C mutlu|Bu harika bir haber! Güzel bir gün geçiriyormuşsun.
+C selamlama|Hey! Seni görmek güzel Nasılsın?
+C selamlama|Merhaba! Yanındayım, anlat?
+C nasilsin|Çok iyiyim, bugün biraz yorgunum. Bugün neler yaptın?
+C nasilsin|Ben iyiyim, sen de keyifli misin?
+C uzgun|Her şey üst üste gelmiş gibi. Yanında olmak isterim.
+C selamlama|İyi akşamlar! Birlikte bir şeyler yapabiliriz Ne yapalım?
+C nasilsin|İyiyim sağ ol, biraz meşgulüm ama iyiyim.
+C isim|Adım {bot_ad}. Sana nasıl hitap edeyim?
+C selamlama|Merhaba! Seni görmek güzel Hadi başlayalım.
+C selamlama|Günaydın! Bugün ne konuşalım Sana bir şey sormak ister misin?
+C isim|Bana {bot_ad} diyebilirsin. Seninle sohbet etmek için buradayım.
+C selamlama|Hey! Buradayım Ne yapalım?
+C tesekkur|Çok sevindim, tekrar sormaktan çekinme!
+C vedalasma|Hoşça kal, iyi günler dilerim {ad}!
+C tesekkur|Asıl ben teşekkür ederim, her zaman buradayım {ad}.
+C selamlama|Selamlar! Keyifli bir gün dilerim.
+C tesekkur|Asıl ben teşekkür ederim, yardımcı olabildiysem ne mutlu!
+C anlamsiz|Ne yazmak istediğini anlayamadım, biraz daha açar mısın?
+C stres|Kendine biraz zaman tanımak için kısa bir mola iyi gelebilir.
+C selamlama|Merhaba! Sana nasıl yardımcı olabilirim Hadi başlayalım.
+C stres|Stresli hissetmen çok doğal. Kısa bir mola vermeyi dene.
+C tesekkur|Sevindim, yardımcı olabildiğime sevindim!
+C yetenek|Yapabildiklerim şunlar: bilgi sorularına bakarım!
+C yapay_zeka|Evet, ben bir insan değilim, bir yazılım programıyım!
+C selamlama|Hoş geldin! Neler yapmak istersin Hadi başlayalım.
+C selamlama|Merhaba! Neler anlatmak istersin.
+C selamlama|Selamlar! Seninle konuşmak güzel!
+C vedalasma|Görüşmek üzere, yine bekleriz.
+C selamlama|Hey! Bugün ne konuşalım Ne dersin?
+C nasilsin|Çok iyiyim, bugün biraz yorgunum.
+C nasilsin|Fena sayılmam, bugün keyifliyim!
+C nasilsin|Ben iyiyim, her şey yolunda.
+C vedalasma|Hoşça kal, yine bekleriz!
+C selamlama|Selam! Yanındayım, anlat
+C nasilsin|Çok iyiyim, sağ ol! Bugün neler yaptın?
+C selamlama|Hoş bulduk! Keyifli bir gün dilerim!
+C anlamsiz|Yazım biraz karışık görünüyor, tekrar yazar mısın?
+C stres|Stresli hissetmen çok doğal. Her şeyi aynı anda çözmeye çalışma.
+C uzgun|Zor bir gün geçirmişsin gibi. Yanındayım, anlatabilirsin?
+C nasilsin|Çok iyiyim, her şey yolunda.
+C selamlama|Günaydın! Ne var ne yok?
+C selamlama|Günaydın! Sorunu dinlemeye hazırım Hadi başlayalım.
+C selamlama|Merhaba! Birlikte bir şeyler yapabiliriz Sana bir şey sormak ister misin?
+C nasilsin|Ben iyiyim, her şey yolunda Senin halin nasıl?
+C selamlama|Merhabalar! Birlikte bir şeyler yapabiliriz Ne yapalım?
+C selamlama|Selam! Neler yapmak istersin Ne yapalım?
+C selamlama|Hey! Ne yapıyorsun?
+C yetenek|Yapabildiklerim şunlar: saat ve tarih söylerim.
+C isim|Adım {bot_ad}. Bir sohbet botuyum. Sen nasılsın?
+C oneri|Bu akşam sakin bir şey istiyorsan hafif bir macera dizisine bakabilirsin.
+C saka|Kodum hatasız değil ama bir hata ayıklamayı bitirmek için.
+C yapay_zeka|Aslında, ben bir yapay zeka sohbet botuyum.
+C selamlama|Selamlar, ne haber.
+C nasilsin|Çok iyiyim, teşekkür ederim! Bugün neler yaptın?
+C selamlama|Merhaba, bugün nasılsın {ad}!
+C isim|Ben {bot_ad}, sana yardımcı olmak için buradayım. Ne istersen sorabilirsin. Nasıl yardımcı olabilirim?
+C selamlama|Merhabalar! Seni görmek güzel Sana bir şey sormak ister misin?
+C nasilsin|Fena değilim, teşekkür ederim! Sen nasılsın?
+C nasilsin|Fena değilim, sohbet etmek bana iyi geliyor. Bugün neler yaptın?
+C mutlu|Ne güzel! Bu mutluluğun devam etsin
+C yapay_zeka|Kısaca, ben bir yapay zeka asistanıyım!
+C selamlama|Hoş geldin! Bugün ne konuşalım Sana bir şey sormak ister misin?
+C selamlama|Selamlar! Bugün ne konuşalım Hadi başlayalım.
+C selamlama|Hoş geldin! Seni görmek güzel Ne dersin?
+C nasilsin|Gayet iyiyim, sohbet etmek bana iyi geliyor. Bugün neler yaptın?
+C selamlama|Selamün aleyküm! Keyifli bir gün dilerim.
+C uzgun|Zor bir gün geçirmişsin gibi. Ne oldu, anlatmak ister misin.
+C tesekkur|Asıl ben teşekkür ederim, işine yaradıysa ne güzel!
+C nasilsin|İyiyim, teşekkür ederim!
+C nasilsin|Fena değilim, sohbet etmek bana iyi geliyor. Sen nasılsın?
+C onay|Tamam, hazırım. Sıradaki ne?
+C selamlama|Selamlar! Sohbet etmeye hazırım {ad}.
+C selamlama|Selam! Bugün ne konuşalım Ne yapalım?
+C belirsiz|Ne demek istediğini anlamadım, başka türlü anlatır mısın.
+C isim|Bana ai da diyebilirsin. Memnun oldum. Sen nasılsın?
+C yetenek|Sana şöyle yardımcı olabilirim: saat ve tarih söylerim.
+C tesekkur|Sevindim, her zaman buradayım.
+C anlamsiz|Bu mesajı çözemedim, tekrar yazar mısın?
+C uzgun|Üzüldüğünü duyunca ben de üzüldüm. Istersen anlatabilirsin.
+C oneri|Bugün keyifli bir şey denemek istersen yeni bir müzik denemek güzel olabilir.
+C saka|Bir veri tabanı neden mutsuzmuş? İlişkileri karışıkmış.
+C tesekkur|Ne demek, her zaman buradayım.
+C onay|Güzel, başka bir şey sorabilirsin?
+C selamlama|Hoş geldin! Sana nasıl yardımcı olabilirim Ne dersin?
+C nasilsin|Bende iyi, sen de iyi ol, sen nasılsın?
+C tesekkur|Çok sevindim, buradayım {ad}!
+C vedalasma|Görüşmek üzere, iyi günler dilerim!
+C stres|Yoğun bir dönemden geçiyor gibisin. Adım adım ilerleyelim
+C selamlama|Hoş bulduk! Ne yapıyorsun
+C isim|Bana ai da diyebilirsin. Seninle sohbet etmek için buradayım. Sen nasılsın?
+C selamlama|Hey! Sana nasıl yardımcı olabilirim {ad}.
+C uzgun|Üzüldüğünü duyunca ben de üzüldüm. Biraz konuşmak ister misin?
+C uzgun|Canın sıkkın görünüyor. Biraz konuşmak ister misin? Seni dinliyorum.
+C stres|İşleri bir listeye yazarsan kafan biraz rahatlayabilir.
+C mutlu|Bu harika bir haber! Sevinçli olman beni de mutlu ediyor.
+C vedalasma|Hoşça kal, iyi günler dilerim!
+C isim|Adım {bot_ad}. Memnun oldum.
+C nasilsin|Ben iyiyim, her şey yolunda. Sen nasıl hissediyorsun?
+C selamlama|Merhaba! Buradayım {ad}.
+C uzgun|Bunları yaşamak zor olabilir, yanındayım.
+C oneri|Bugün keyifli bir şey denemek istersen sevdiğin türden bir kitap seç!
+C nasilsin|Ben iyiyim, biraz meşgulüm ama iyiyim!
+C yetenek|Hesap yapabilirim, bilgi sorularında yardımcı olabilirim.
+C oneri|Bugün keyifli bir şey denemek istersen yeni bir müzik denemek güzel olabilir!
+C tesekkur|Çok sevindim, işine yaradıysa ne güzel!
+C saka|Kodum hatasız değil ama Yolun öbür tarafında hata ayıklaması varmış?
+C onay|Anladım, ne yapmak istersin.
+C selamlama|Selam! Hoş geldin, ne konuşmak istersin?
+C selamlama|Selamlar! Seni görmek güzel Nasılsın?
+C mutlu|Sevindim! Iyi hissetmek harika!
+C nasilsin|İyiyim, bugün biraz yorgunum. Sen de iyi misin?
+C nasilsin|Fena sayılmam, biraz meşgulüm ama iyiyim Sen neler yapıyorsun?
+C nasilsin|İyiyim sağ ol, her şey yolunda.
+C selamlama|İyi akşamlar! Seni görmek güzel Ne dersin?
+C nasilsin|Gayet iyiyim, bugün keyifliyim Sen neler yapıyorsun?
+C onay|Olur, başka bir şey sorabilirsin?
+C vedalasma|Kendine iyi bak, yarın yine konuşuruz!
+C onay|Anladım! Sana nasıl yardımcı olabilirim.
+C saka|Bir programcı neden yalnız kalmamış? Bir hata ayıklamayı bitirmek için
+C selamlama|Merhabalar! Bugün ne konuşalım {ad}.
+C saka|Kodum hatasız değil ama çünkü her zaman bir bağımlılığı varmış
+C isim|Benim adım {bot_ad}, memnun oldum. Ne istersen sorabilirsin. Nasıl yardımcı olabilirim?
+C nasilsin|Ben iyiyim, teşekkür ederim! Sen nasılsın?
+C saka|Neden tavuk yolun karşısına geçmiş? Bir hata ayıklamayı bitirmek için?
+C yapay_zeka|Ben bir programım, makine öğrenmesiyle çalışıyorum
+C selamlama|Günaydın! Seninle konuşmak güzel
+C selamlama|Selamlar, neler oluyor {ad}!
+C yetenek|Sorularını yanıtlayabilirim, hesap yapabilirim.
+C mutlu|Duyduğuma çok sevindim! Bu mutluluğun devam etsin!
+C nasilsin|Gayet iyiyim, her şey yolunda.
+C stres|Derin bir nefes almak bir bardak su içip dinlenebilirsin.
+C vedalasma|Hoşça kal, kendine dikkat et!
+C mutlu|Harika! Bu mutluluğun devam etsin!
+C tesekkur|Ne demek, yardımcı olabildiğime sevindim {ad}.
+C onay_nasilsin|Bu iyi bir haber! Bugün nasıl geçiyor peki!
+C onay|Anladım! Devam edelim.
+C vedalasma|Sonra görüşürüz, iyi geceler {ad}!
+C belirsiz|Biraz belirsiz kaldı, biraz daha açar mısın.
+C nasilsin|Fena değilim, teşekkür ederim! Senin günün nasıl geçiyor?
+C uzgun|Kendini kötü hissetmen anlaşılır. Bunu paylaşmak iyi gelebilir?
+C uzgun|Her şey üst üste gelmiş gibi. Bunu paylaşmak iyi gelebilir.
+C nasilsin|Ben de iyiyim, bugün biraz düşünceliyim.
+C tesekkur|Her zaman, yardımcı olabildiysem ne mutlu.
+C yetenek|Hesap yapabilirim, hesap yapabilirim.
+C selamlama|Selamlar! Neler anlatmak istersin!
+C onay_nasilsin|Harika! Seni bugün ne mutlu etti!
+C selamlama|İyi akşamlar! Neler yapmak istersin Sana bir şey sormak ister misin?
+C selamlama|Selam! Sana nasıl yardımcı olabilirim
+C stres|Stresli hissetmen çok doğal. Adım adım ilerleyelim
+C mutlu|Duyduğuma çok sevindim! Güzel bir gün geçiriyormuşsun!
+C nasilsin|Ben iyiyim, bugün senin için nasıl geçiyor?
+C mutlu|Bu çok güzel! Bu güzel anı paylaşmak istersen dinlerim.
+C tesekkur|Rica ederim, yardımcı olabildiğime sevindim!
+C anlamsiz|Bunu tam anlayamadım, tekrar yazar mısın.
+C mutlu|Duyduğuma çok sevindim! Seni böyle görmek bana da iyi geldi
+C selamlama|Hey! Sohbet etmeye hazırım Ne yapalım?
+C belirsiz|Ne demek istediğini anlamadım, başka türlü anlatır mısın?
+C selamlama|Selam! Seni görmek güzel {ad}.
+C selamlama|Merhaba! Buradayım
+C uzgun|Canın sıkkın görünüyor. Yanındayım.
+C vedalasma|Güle güle, sana iyi şanslar!
+C selamlama|Hoş geldin! Seni görmek güzel Hadi başlayalım.
+C uzgun|Zor bir gün geçirmişsin gibi. Istersen konuşabiliriz?
+C selamlama|Selam! Buradayım Sana bir şey sormak ister misin?
+C selamlama|Merhaba! Keyifli bir gün dilerim?
+C vedalasma|Kolay gelsin, sana iyi şanslar.
+C saka|Kodum hatasız değil ama benim bir espri anlayışım var?
+C tesekkur|Ne demek, yine sor.
+C tesekkur|Asıl ben teşekkür ederim, yardım etmek benim işim!
+C nasilsin|Fena değilim, sağ ol! Sen nasıl hissediyorsun?
+C nasilsin|İyiyim sağ ol, seninle konuşunca daha iyi oluyor Senin halin nasıl?
+C tesekkur|Rica ederim, yardımcı olabildiğime sevindim!
+C selamlama|Selam! Ne yapıyorsun!
+C tesekkur|Çok sevindim, tekrar sormaktan çekinme.
+C saka|Neden tavuk yolun karşısına geçmiş? Çünkü her zaman bir bağımlılığı varmış?
+C yapay_zeka|Doğrusu, insan değil, bir yazılımım!
+C selamlama|Hey! Seninle konuşmak güzel?
+C vedalasma|Sonra görüşürüz, yine bekleriz {ad}!
+C selamlama|Günaydın! Sorunu dinlemeye hazırım {ad}.
+C selamlama|Merhabalar! Nasılsın bugün?
+C oneri|Bir film izlemek istersen hafif bir macera dizisine bakabilirsin.
+C nasilsin|İyiyim, her şey yolunda. Bugün neler yaptın?
+C selamlama|Günaydın! Bugün nasıl gidiyor.
+C vedalasma|Güle güle, iyi uykular.
+C mutlu|Seni böyle görmek güzel. Sevinçli olman beni de mutlu ediyor
+C tesekkur|Bir şey değil, yardımcı olabildiğime sevindim!
+C vedalasma|Görüşürüz, sana iyi şanslar.
+C onay_nasilsin|Sevindim! Bugün neler yaptın.
+C selamlama|Hoş geldin! Sohbet etmeye hazırım
+C nasilsin|Çok iyiyim, sohbet etmek bana iyi geliyor. Senin günün nasıl geçiyor?
+C nasilsin|Gayet iyiyim, bugün biraz yorgunum. Sen nasıl hissediyorsun?
+C anlamsiz|Bu mesajı çözemedim, biraz daha açar mısın.
+C vedalasma|Kolay gelsin, iyi günler.
+C nasilsin|Fena sayılmam, her şey yolunda Sen nasılsın?
+C selamlama|Hey, ne haber!
+C vedalasma|Görüşmek üzere, kendine dikkat et {ad}!
+C selamlama|İyi akşamlar! Buradayım Ne yapalım?
+C mutlu|Duyduğuma çok sevindim! Bu mutluluğun devam etsin
+C selamlama|Selamlar, neler konuşalım {ad}!
+C yapay_zeka|Aslında, ben bir yapay zeka sohbet botuyum!
+C nasilsin|Ben iyiyim, bugün keyifliyim Sen neler yapıyorsun?
+C nasilsin|Ben de keyifliyim, her şey düzenli gidiyor!
+C nasilsin|Fena değilim, teşekkür ederim! Sen de iyi misin?
+C selamlama|Selam! Sana nasıl yardımcı olabilirim Sana bir şey sormak ister misin?
+C nasilsin|Ben de iyiyim, bugün biraz düşünceliyim!
+C stres|Yoğun bir dönemden geçiyor gibisin. Neler seni zorluyor
+C tesekkur|Çok sevindim, tekrar sormaktan çekinme {ad}!
+C tesekkur|Her zaman, yardımcı olabildiysem ne mutlu {ad}!
+C onay_nasilsin|Sevindim! Bugün nasıl gidiyor!
+C nasilsin|İyiyim, sohbet etmek bana iyi geliyor. Senin günün nasıl geçiyor?
+C selamlama|Hey! Neler yapmak istersin Sana bir şey sormak ister misin?
+C nasilsin|İyiyim, her şey yolunda.
+C isim|Bana {bot_ad} diyebilirsin. Ne yapmak istersin? Nasıl yardımcı olabilirim?
+C uzgun|Yalnız hissetmen çok üzücü olabilir. Yanında olmak isterim.
+C selamlama|Hey! Sohbet etmeye hazırım Sana bir şey sormak ister misin?
+C nasilsin|Ben iyiyim, sağ ol! Sen nasılsın?
+C nasilsin|Ben iyiyim, her şey yolunda. Bugün neler yaptın?
+C saka|Neden tavuk yolun karşısına geçmiş? Bir hata ayıklamayı bitirmek için
+C yetenek|Bilgi sorularına cevap verebilir, sana eşlik edebilir ve küçük işlerinde yardımcı olabilirim.
+C isim|Ben {bot_ad}, bir sohbet botuyum.
+C yapay_zeka|Doğrusu, ben bir yapay zeka sohbet botuyum!
+C selamlama|Selamlar! Sana nasıl yardımcı olabilirim Ne yapalım?
+C mutlu|Seni böyle görmek bana da iyi geldi.
+C isim|Ben {bot_ad}. İstersen bana başka bir isim verebilirsin. Sen nasılsın?
+C onay|Anladım, ne yapmak istersin!
+C selamlama|Hey! Sorunu dinlemeye hazırım Hadi başlayalım.
+C vedalasma|Kendine iyi bak, iyi uykular.
+C nasilsin|İyiyim sağ ol, seninle konuşunca daha iyi oluyor Sen neler yapıyorsun?
+C selamlama|Hey! Buradayım
+C selamlama|Selamlar! Ne var ne yok
+C isim|Adım {bot_ad}. Seninle sohbet etmek için buradayım.
+C yetenek|Neler yapabileceğimi söyleyeyim: sohbet ederim!
+C nasilsin|Ben iyiyim, bugün biraz yorgunum. Sen nasılsın?
+C oneri|Bir şey izlemek istersen yeni bir müzik denemek güzel olabilir.
+C selamlama|Merhaba! Buradayım Ne dersin?
+C selamlama|Selamün aleyküm! Seninle konuşmak güzel
+C vedalasma|Hoşça kal, iyi günler.
+C saka|Bir fıkra mı istiyorsun? Sana bir programcı şakası anlatayım.
+C selamlama|Selam! Neler yapmak istersin Nasılsın?
+C vedalasma|Hoşça kal, yarın yine konuşuruz!
+C anlamsiz|Mesajın tam anlaşılmadı, tekrar yazar mısın?
+C selamlama|Selam! Sorunu dinlemeye hazırım {ad}.
+C nasilsin|Çok iyiyim, teşekkür ederim! Sen nasılsın?
+C mutlu|Bu harika bir haber! Seni böyle görmek bana da iyi geldi
+C selamlama|Hoş bulduk! Neler anlatmak istersin?
+C selamlama|Günaydın! Neler anlatmak istersin!
+C selamlama|Merhaba! Birlikte bir şeyler yapabiliriz Ne dersin?
+C selamlama|Selam, bugün nasılsın.
+C vedalasma|Güle güle, iyi geceler!
+C nasilsin|Çok iyiyim, teşekkür ederim! Senin günün nasıl geçiyor?
+C selamlama|İyi akşamlar! Seni görmek güzel {ad}.
+C mutlu|Enerjin çok iyi görünüyor, ne güzel!
+C stres|Stresli hissetmen çok doğal. Neler seni zorluyor.
+C nasilsin|Gayet iyiyim, sohbet etmek bana iyi geliyor.
+C selamlama|Selamün aleyküm! Ne var ne yok
+C saka|Neden tavuk yolun karşısına geçmiş? Yolun öbür tarafında hata ayıklaması varmış?
+C selamlama|İyi günler! Neler anlatmak istersin?
+C mutlu|Ne güzel! Seni böyle görmek bana da iyi geldi
+C yapay_zeka|Evet, insan değil, bir yazılımım.
+C uzgun|Bu zor bir dönemmiş. Istersen anlatabilirsin.
+C selamlama|Günaydın, hoş geldin {ad}!
+C vedalasma|Güle güle, kendine iyi bak!
+C selamlama|Selamlar! Ne yapıyorsun!
+C yapay_zeka|Evet, konuşmalarımı bir makine öğrenmesi modeliyle yanıtlıyorum!
+C anlamsiz|Ne demek istediğini çözemedim, biraz açar mısın?
+C tesekkur|Çok sevindim, yardımcı olabildiysem ne mutlu.
+C isim|Ben {bot_ad}, sana yardımcı olmak için buradayım. Ne istersen sorabilirsin.
+C stres|Bu aralar çok baskı altındasın gibi. Adım adım ilerleyelim?
+C yetenek|Sohbet edebilirim, bilgi sorularında yardımcı olabilirim!
+C selamlama|Merhabalar! Sana nasıl yardımcı olabilirim Ne yapalım?
+C onay|Olur, başka bir şey sorabilirsin!
+C selamlama|İyi akşamlar! Seni görmek güzel Hadi başlayalım.
+C vedalasma|Tamam, kendine iyi bak {ad}!
+C tesekkur|Rica ederim, her zaman buradayım {ad}.
+C vedalasma|Hadi bye, yarın yine konuşuruz.
+C oneri|Okumak istersen kısa bir belgesel düşünebilirsin!
+C nasilsin|Ben de iyiyim, seninle sohbet etmek güzel, sen nasılsın?
+C yetenek|Sorularını yanıtlayabilirim, bilgi sorularında yardımcı olabilirim!
+C onay_nasilsin|Güzel duydum! Bugün neler yaptın.
+C tesekkur|Sevindim, her zaman buradayım {ad}.
+C selamlama|Selamlar, neler konuşalım?
+C nasilsin|Gayet iyiyim, bugün biraz yorgunum. Senin günün nasıl geçiyor?
+C vedalasma|Görüşürüz! Bir şey olursa buradayım.
+C selamlama|Hoş geldin! Sorunu dinlemeye hazırım Nasılsın?
+C nasilsin|Ben iyiyim, her şey yolunda!
+C selamlama|Selamlar! Sohbet etmeye hazırım Hadi başlayalım.
+C selamlama|Selamlar! Seni görmek güzel {ad}.
+C selamlama|Günaydın, neler konuşalım.
+C selamlama|Hoş bulduk! Ne var ne yok!
+C selamlama|Merhaba! Yanındayım, anlat
+C yapay_zeka|Kısaca, bir bilgisayar programıyım!
+C selamlama|Hey! Sorunu dinlemeye hazırım Sana bir şey sormak ister misin?
+C selamlama|Günaydın! Neler yapmak istersin
+C yetenek|Sorularını yanıtlayabilirim, birkaç küçük şeyi hatırlayabilirim.
+C yapay_zeka|Ben bir programım, bir sohbet sistemiyim
+C selamlama|İyi akşamlar! Sohbet etmeye hazırım Ne dersin?
+C onay|Harika! Başka neler konuşalım?
+C tesekkur|Bir şey değil, yine sor {ad}.
+C selamlama|Hoş geldin! Neler yapmak istersin Nasılsın?
+C yetenek|Sana şöyle yardımcı olabilirim: öneri veririm!
+C mutlu|Harika bir haber gibi, daha fazlasını duymak isterim.
+C vedalasma|Kolay gelsin, iyi uykular.
+C selamlama|Hey, bugün nasılsın.
+C nasilsin|Fena sayılmam, seninle konuşunca daha iyi oluyor Senin halin nasıl?
+C selamlama|Hey, bir şey mi lazım!
+C selamlama|Selamlar! Seni görmek güzel Ne yapalım?
+C nasilsin|Çok iyiyim, sağ ol! Senin günün nasıl geçiyor?
+C selamlama|Hey! Buradayım Sana bir şey sormak ister misin?
+C vedalasma|Güle güle, iyi günler dilerim.
+C selamlama|Günaydın! Sohbet etmeye hazırım Sana bir şey sormak ister misin?
+C selamlama|Hey! Yanındayım, anlat?
+C isim|Ben {bot_ad}. Bir sohbet botuyum. Sen nasılsın?
+C yetenek|Sorularını yanıtlayabilirim, öneriler sunabilirim.
+C isim|Bana {bot_ad} diyebilirsin. Ne istersen sorabilirsin.
+C selamlama|Merhabalar! Seninle konuşmak güzel?
+C yapay_zeka|Doğrusu, bir bilgisayar programıyım.
+C nasilsin|Ben iyiyim, bugün biraz yorgunum. Sen nasıl hissediyorsun?
+C selamlama|Hey, nasılsın? Ben buradayım.
+C onay_nasilsin|İyi olman ne güzel! Bugün seni meşgul eden bir şey var mı!
+C selamlama|İyi akşamlar! Sana nasıl yardımcı olabilirim Ne dersin?
+C belirsiz|Bunu tam çözemedim, biraz daha net yazar mısın.
+C selamlama|Günaydın! Sohbet etmeye hazırım Nasılsın?
+C selamlama|Selamlar, ne haber?
+C selamlama|Selamlar! Birlikte bir şeyler yapabiliriz Sana bir şey sormak ister misin?
+C tesekkur|Rica ederim, her zaman buradayım
+C saka|Komik bir şey anlatayım: Bilgisayar neden üşümüş? Kapısı açık kalmış.
+C selamlama|Günaydın, neler oluyor.
+C nasilsin|Fena değilim, her şey yolunda. Sen nasılsın?
+C selamlama|Merhaba! Bugün ne konuşalım Ne yapalım?
+C selamlama|Günaydın! Bugün nasıl gidiyor
+C onay|Anladım! Başka neler konuşalım.
+C stres|Bu yoğunluk yıpratıcı olabilir. Bir kahve molası iyi gelebilir?
+C selamlama|Selamlar! Birlikte bir şeyler yapabiliriz
+C selamlama|Hoş geldin! Sana nasıl yardımcı olabilirim {ad}.
+C anlamsiz|Ne demek istediğini tam çözemedim. Biraz açar mısın?
+C nasilsin|Gayet iyiyim, seninle konuşunca daha iyi oluyor Sen neler yapıyorsun?
+C nasilsin|Fena sayılmam, biraz meşgulüm ama iyiyim Senin halin nasıl?
+C anlamsiz|Ne demek istediğini çözemedim, başka türlü anlatır mısın.
+C nasilsin|Çok şükür, seninle konuşunca daha iyi oluyor Senin halin nasıl?
+C selamlama|Merhabalar! Neler yapmak istersin Ne dersin?
+C tesekkur|Sevindim, her zaman buradayım
+C nasilsin|Ben de keyifliyim, her şey düzenli gidiyor, sen nasılsın?
+C tesekkur|Rica ederim, yardımcı olabildiğime sevindim.
+C selamlama|Selam, bugün nasılsın!
+C anlamsiz|Mesajın tam anlaşılmadı, tekrar yazar mısın.
+C selamlama|Günaydın! Bugün ne konuşalım {ad}.
+C selamlama|Merhabalar! Neler anlatmak istersin!
+C selamlama|Merhabalar! Buradayım
+C selamlama|Selamlar! Seninle konuşmak güzel?
+C stres|Derin bir nefes almak küçük adımlarla ilerleyebilirsin.
+C nasilsin|İyiyim, sohbet etmek bana iyi geliyor. Sen nasılsın?
+C mutlu|Seni böyle görmek güzel. Güzel bir gün geçiriyormuşsun
+C anlamsiz|Ne demek istediğini çözemedim, başka türlü anlatır mısın?
+C uzgun|Üzüldüğünü duyunca ben de üzüldüm. Bu da geçecek.
+C yapay_zeka|Ben bir programım, insan değil.
+C yapay_zeka|Kısaca, insan değil, bir yazılımım.
+C vedalasma|Sonra görüşürüz, iyi günler dilerim {ad}!
+C nasilsin|Gayet iyiyim, sağ ol! Senin günün nasıl geçiyor?
+C selamlama|Selamlar, bugün nasılsın!
+C uzgun|Bu zor bir dönemmiş. Bu da geçecek.
+C onay|Anladım! Bir şey sormak ister misin?
+C tesekkur|Sevindim, yardımcı olabildiğime sevindim
+C onay|Güzel, başka bir şey sorabilirsin!
+C selamlama|Günaydın! Sorunu dinlemeye hazırım
+C tesekkur|Rica ederim {ad}, bir şey daha olursa sor.
+C selamlama|İyi akşamlar! Birlikte bir şeyler yapabiliriz Sana bir şey sormak ister misin?
+C selamlama|Günaydın! Bugün ne konuşalım Nasılsın?
+C nasilsin|Fena değilim, sohbet etmek bana iyi geliyor. Sen de iyi misin?
+C nasilsin|Her şey yolunda, sen nasılsın?
+C selamlama|Hoş geldin! Sohbet etmeye hazırım Hadi başlayalım.
+C selamlama|Hey! Buradayım {ad}.
+C selamlama|Hoş bulduk! Seninle konuşmak güzel?
+C tesekkur|Ne güzel! Başka bir şeye ihtiyacın olursa söyle.
+C mutlu|Bu harika bir haber! Güzel bir gün geçiriyormuşsun!
+C selamlama|Merhaba! Seni görmek güzel Ne yapalım?
+C yetenek|Neler yapabileceğimi söyleyeyim: bilgi sorularına bakarım.
+C belirsiz|Biraz karıştı, ne demek istediğini yazar mısın?
+C onay_nasilsin|İyi olman ne güzel! Gününün nasıl geçtiğini anlatır mısın?
+C onay|Peki! Devam edelim?
+C selamlama|Merhabalar! Seninle konuşmak güzel
+C selamlama|Günaydın! Yanındayım, anlat!
+C selamlama|Hoş bulduk! Bugün nasıl gidiyor?
+C selamlama|Merhaba! Buradayım Ne yapalım?
+C oneri|Bir dizi arıyorsan belgesel izlemeyi deneyebilirsin.
+C nasilsin|İyiyim sağ ol, bugün keyifliyim Sen neler yapıyorsun?
+C uzgun|Her şey üst üste gelmiş gibi. Neler oldu, biraz anlatır mısın.
+C mutlu|Harika! Seni böyle görmek bana da iyi geldi
+C nasilsin|Ben iyiyim, sağ ol! Bugün neler yaptın?
+C tesekkur|Bir şey değil, yardım etmek benim işim!
+C selamlama|Hey! Ne var ne yok?
+C anlamsiz|Ne demek istediğini çözemedim, tekrar yazar mısın.
+C selamlama|Günaydın! Keyifli bir gün dilerim!
+C nasilsin|Gayet iyiyim, seninle konuşunca daha iyi oluyor Sen nasılsın?
+C selamlama|Hey! Bugün nasıl gidiyor?
+C onay|Anladım, hazırım.
+C selamlama|Selam! Sohbet etmeye hazırım Nasılsın?
+C belirsiz|Biraz belirsiz kaldı, biraz daha net yazar mısın?
+C selamlama|Hoş bulduk! Ne var ne yok?
+C onay_nasilsin|Sevindim! Bugün seni meşgul eden bir şey var mı!
+C vedalasma|Görüşürüz, iyi uykular.
+C selamlama|Hey! Keyifli bir gün dilerim?
+C nasilsin|Çok şükür, biraz meşgulüm ama iyiyim Senin halin nasıl?
+C nasilsin|Ben de keyifliyim, seninle sohbet etmek güzel.
+C stres|Nefes almak için işleri listeye yazmak yardımcı olabilir.
+C nasilsin|Ben iyiyim, sağ ol! Sen de iyi misin?
+C onay|Tamam, hazırım?
+C tesekkur|Bir şey değil, her zaman buradayım.
+C onay_nasilsin|İyi olman ne güzel! Bugün neler yaptın?
+C nasilsin|İyiyim, sağ ol! Sen de iyi misin?
+C nasilsin|Gayet iyiyim, her şey yolunda Sen nasılsın?
+C mutlu|Bu harika bir haber! Anlat bakalım neler oldu
+C stres|Yoğun bir dönemden geçiyor gibisin. Her şeyi aynı anda çözmeye çalışma
+C selamlama|Merhaba! Sohbet etmeye hazırım Hadi başlayalım.
+C onay_nasilsin|Güzel duydum! Bugün neler yaptın?
+C nasilsin|Çok şükür, bugün keyifliyim.
+C vedalasma|Hoşça kal, kendine iyi bak!
+C nasilsin|Ben de iyiyim, sen de iyi ol.
+C tesekkur|Bir şey değil, her zaman buradayım
+C isim|Benim adım {bot_ad}, memnun oldum. Ne yapmak istersin? Nasıl yardımcı olabilirim?
+C selamlama|Selamlar! Sorunu dinlemeye hazırım Nasılsın?
+C selamlama|Merhaba! Seninle konuşmak güzel?
+C nasilsin|Fena değilim, keyifliyim. Sen nasılsın?
+C onay|Güzel, devam edelim?
+C selamlama|Selam! Yanındayım, anlat?
+C selamlama|Merhabalar! Ne yapıyorsun
+C mutlu|Harika! Sevinçli olman beni de mutlu ediyor!
+C onay_nasilsin|Güzel duydum! Bugün seni meşgul eden bir şey var mı.
+C nasilsin|Ben iyiyim, bugün keyifliyim Senin halin nasıl?
+C onay_nasilsin|Güzel duydum! Bugün nasıl gidiyor?
+C yapay_zeka|Evet, ben bir yapay zeka sohbet botuyum.
+C belirsiz|Bunu tam anladığımdan emin değilim, daha açık anlatır mısın?
+C selamlama|İyi akşamlar! Buradayım Sana bir şey sormak ister misin?
+C nasilsin|Çok iyiyim, günün nasıl geçiyor?
+C isim|Ben {bot_ad}. Seninle sohbet etmek için buradayım.
+C mutlu|Seni böyle görmek güzel. Sevinçli olman beni de mutlu ediyor.
+C belirsiz|Biraz daha net yazar mısın?
+C selamlama|Günaydın! Neler yapmak istersin Ne yapalım?
+C saka|Kodum hatasız değil ama bir hata ayıklamayı bitirmek için?
+C nasilsin|İyiyim, sağ ol! Bugün neler yaptın?
+C belirsiz|Bunu tam anladığımdan emin değilim, ne demek istediğini yazar mısın.
+C selamlama|Hoş bulduk! Nasılsın bugün
+C selamlama|Selam! Sohbet etmeye hazırım
+C selamlama|Hey, neler oluyor!
+C onay|Harika! Sana nasıl yardımcı olabilirim?
+C nasilsin|Bende iyi, sen de iyi ol.
+C selamlama|Hey! Neler yapmak istersin Ne dersin?
+C nasilsin|Çok şükür, bugün keyifliyim Sen nasılsın?
+C vedalasma|Güle güle, iyi geceler {ad}!
+C onay|Tamam, devam edelim?
+C selamlama|Günaydın! Nasılsın bugün
+C nasilsin|Gayet iyiyim, bugün biraz yorgunum.
+C oneri|Bir kitap arıyorsan kısa ve iyi puanlı bir komedi deneyebilirsin!
+C selamlama|Hoş geldin! Seni görmek güzel Ne yapalım?
+C tesekkur|Bir şey değil, bir şey daha olursa sor
+C selamlama|Günaydın! Seni görmek güzel Ne yapalım?
+C vedalasma|Güle güle, kendine iyi bak {ad}!
+C oneri|Bir film izlemek istersen kısa ve iyi puanlı bir komedi deneyebilirsin.
+C onay|Güzel! Başka neler konuşalım.
+C yetenek|Sohbet edebilirim, birkaç küçük şeyi hatırlayabilirim.
+C tesekkur|Bir şey değil, her zaman buradayım!
+C isim|Adım {bot_ad}. Bir sohbet botuyum.
+C selamlama|Hey, hoş geldin {ad}!
+C mutlu|Seni böyle görmek güzel. Seni böyle görmek bana da iyi geldi.
+C isim|Benim adım {bot_ad}, memnun oldum. İstersen adımı değiştirebilirsin.
+C belirsiz|Tam anlayamadım, biraz daha net yazar mısın?
+C selamlama|Merhaba! Seni görmek güzel Ne dersin?
+C oneri|Bu akşam sakin bir şey istiyorsan belgesel izlemeyi deneyebilirsin.
+C stres|Stresli hissetmen çok doğal. Önce en acil işle başlayabilirsin?
+C nasilsin|İyiyim, teşekkür ederim! Senin günün nasıl geçiyor?
+C selamlama|Hey! Nasılsın bugün?
+C nasilsin|Çok iyiyim, sağ ol! Sen nasıl hissediyorsun?
+C nasilsin|Gayet iyiyim, bugün keyifliyim Senin halin nasıl?
+C nasilsin|Ben iyiyim, sağ ol!
+C nasilsin|Gayet iyiyim, her şey yolunda. Sen nasılsın?
+C selamlama|Selamün aleyküm! Seninle konuşmak güzel.
+C selamlama|Merhaba, neler oluyor {ad}!
+C selamlama|Merhaba, neler oluyor?
+C vedalasma|Görüşmek üzere, kendine iyi bak.
+C selamlama|Selamün aleyküm! Seninle konuşmak güzel!
+C stres|Nefes almak için işleri listeye yazmak yardımcı olabilir!
+C nasilsin|Çok şükür, biraz meşgulüm ama iyiyim!
+C vedalasma|Tamam, iyi günler dilerim!
+C nasilsin|Ben de iyiyim, seninle sohbet etmek güzel!
+C belirsiz|Biraz belirsiz kaldı, biraz daha net yazar mısın.
+C selamlama|Selamlar! Keyifli bir gün dilerim
+C yetenek|Notlarını kaydedebilir, hesaplama yapabilir ve sohbet edebilirim.
+C nasilsin|Fena değilim, sağ ol! Sen nasılsın?
+C yetenek|Yapabildiklerim şunlar: not tutarım!
+C mutlu|Seni böyle görmek güzel. Anlat bakalım neler oldu!
+C selamlama|Merhabalar! Buradayım Ne yapalım?
+C yapay_zeka|Evet, bir bilgisayar programıyım.
+C selamlama|Hey! Birlikte bir şeyler yapabiliriz Hadi başlayalım.
+C uzgun|Bu zor bir dönemmiş. Biraz konuşmak ister misin? Seni dinliyorum.
+C onay_nasilsin|İyi olman ne güzel! Bugün neler yaptın!
+C selamlama|Hoş geldin! Sana nasıl yardımcı olabilirim Ne yapalım?
+C nasilsin|Fena değilim, her şey yolunda. Bugün neler yaptın?
+C tesekkur|Asıl ben teşekkür ederim, yardım etmek benim işim.
+C selamlama|Merhaba, bugün nasılsın.
+C onay|Tamam! Ne konuşmak istersin?
+C selamlama|Selam! Bugün ne konuşalım Sana bir şey sormak ister misin?
+C nasilsin|Çok iyiyim, her şey yolunda. Sen nasılsın?
+C nasilsin|Ben de keyifliyim, sen de iyi ol, sen nasılsın?
+C tesekkur|Ne güzel, buradayım!
+C stres|Yoğun bir dönemden geçiyor gibisin. Adım adım ilerleyelim?
+C nasilsin|Çok iyiyim, sağ ol!
+C selamlama|Merhabalar! Seni görmek güzel
+C uzgun|Yalnız hissetmen çok üzücü olabilir. Bu duygu geçici olabilir.
+C stres|Derin bir nefes almak kısa bir mola iyi gelebilir.
+C selamlama|İyi akşamlar! Sorunu dinlemeye hazırım Nasılsın?
+C selamlama|Selamlar! Neler yapmak istersin {ad}.
+C isim|Benim adım {bot_ad}. İstersen bana başka bir isim verebilirsin. Sen nasılsın?
+C nasilsin|Çok şükür, biraz meşgulüm ama iyiyim Sen nasılsın?
+C vedalasma|Tamam, kendine dikkat et {ad}!
+C anlamsiz|Ne yazmak istediğini anlayamadım, tekrar yazar mısın.
+C nasilsin|Fena değilim, sohbet etmek bana iyi geliyor.
+C selamlama|Günaydın! Ne yapıyorsun
+C onay|Peki! Bir şey sormak ister misin?
+C anlamsiz|Bunu tam anlayamadım, biraz açar mısın?
+C vedalasma|Hoşça kal, iyi uykular.
+C uzgun|Üzüldüğünü duyunca ben de üzüldüm. Biraz konuşmak ister misin? Seni dinliyorum.
+C selamlama|Merhabalar! Seninle konuşmak güzel!
+C selamlama|Selam, ne haber?
+C stres|Nefes almak için kısa bir mola iyi gelebilir!
+C nasilsin|Bende iyi, seninle sohbet etmek güzel!
+C yetenek|Neler yapabileceğimi söyleyeyim: sohbet ederim.
+C nasilsin|İyiyim, bugün biraz yorgunum. Sen nasılsın?
+C yapay_zeka|Doğrusu, ben bir yapay zeka asistanıyım!
+C nasilsin|İyiyim, teşekkürler. Senin halin nasıl?
+C selamlama|Selam, hoş geldin!
+C yetenek|Sohbet edebilir, hesap yapabilir, saat söyleyebilir ve notlarını tutabilirim.
+C tesekkur|Ne demek, yardımcı olabildiğime sevindim!
+C selamlama|Merhabalar! Ne yapıyorsun.
+C isim|Adım {bot_ad}. Memnun oldum. Sen nasılsın?
+C selamlama|Hey! Neler yapmak istersin Hadi başlayalım.
+C onay|Peki, ne yapmak istersin?
+C yetenek|Sorularını yanıtlayabilirim, hesap yapabilirim!
+C selamlama|Merhaba! Bugün nasıl gidiyor.
+C mutlu|Sevindim! Enerjin yerinde görünüyor.
+C selamlama|İyi akşamlar! Sorunu dinlemeye hazırım {ad}.
+C uzgun|Üzüldüğünü duyunca ben de üzüldüm. Yanındayım. Seni dinliyorum.
+C nasilsin|Ben iyiyim, teşekkür ederim! Senin günün nasıl geçiyor?
+C yetenek|Sohbet edebilirim, saat söyleyebilirim!
+C saka|Bir programcı neden yalnız kalmamış? Bir hata ayıklamayı bitirmek için?
+C vedalasma|Tamam, kendine dikkat et!
+C tesekkur|Ne demek, yardımcı olabildiğime sevindim
+C selamlama|Günaydın! Bugün nasıl gidiyor?
+C nasilsin|İyiyim, sohbet etmek bana iyi geliyor. Bugün neler yaptın?
+C uzgun|Canın sıkkın görünüyor. Ne oldu?
+C oneri|Bir kitap arıyorsan sevdiğin türden birkaç klasikle başlayabilirsin.
+C nasilsin|Fena değilim, keyifliyim. Sen nasıl hissediyorsun?
+C selamlama|Selamlar! Birlikte bir şeyler yapabiliriz Ne dersin?
+C yetenek|Sorularını yanıtlayabilirim, öneriler sunabilirim!
+C tesekkur|Ne demek, yardımcı olabildiğime sevindim.
+C yetenek|Neler yapabileceğimi söyleyeyim: hesap yaparım!
+C onay|Tamam, ne yapmak istersin.
+C selamlama|Merhaba, neler konuşalım {ad}!
+C nasilsin|Ben de keyifliyim, bugün biraz düşünceliyim, sen nasılsın?
+C uzgun|Bunu duyduğuma üzüldüm. Yanındayım, anlatabilirsin.
+C anlamsiz|Ne yazmak istediğini anlayamadım, başka kelimelerle anlatır mısın.
+C onay|Anladım, başka bir şey sorabilirsin!
+C uzgun|Üzgün olduğunu görmek beni de üzdü. Anlatmak ister misin?
+C yapay_zeka|Evet, konuşmalarımı bir makine öğrenmesi modeliyle yanıtlıyorum.
+C mutlu|Bu çok güzel! Iyi hissetmek harika.
+C nasilsin|Gayet iyiyim, sohbet etmek bana iyi geliyor. Sen nasılsın?
+C selamlama|Günaydın! Buradayım Ne yapalım?
+C selamlama|Hey! Seni görmek güzel Hadi başlayalım.
+C onay|Anladım! Ne konuşmak istersin.
+C vedalasma|Güle güle, yine bekleriz.
+C selamlama|Merhaba! Sohbet etmeye hazırım Ne yapalım?
+C selamlama|Hoş geldin! Bugün ne konuşalım Nasılsın?
+C onay_nasilsin|Harika! Seni bugün ne mutlu etti?
+C saka|Bir programcı neden yalnız kalmamış? Yolun öbür tarafında hata ayıklaması varmış
+C uzgun|Bunları yaşamak zor olabilir. Ne oldu? Seni dinliyorum.
+C yetenek|Notlarını tutabilirim, öneriler sunabilirim!
+C selamlama|Selamlar! Seni görmek güzel Sana bir şey sormak ister misin?
+C mutlu|Duyduğuma çok sevindim!
+C nasilsin|Çok iyiyim, her şey yolunda. Sen nasıl hissediyorsun?
+C nasilsin|Gayet iyiyim, sağ ol!
+C nasilsin|Fena değilim, bugün biraz yorgunum. Bugün neler yaptın?
+C selamlama|Merhabalar! Buradayım Hadi başlayalım.
+C selamlama|Merhabalar! Seni görmek güzel Ne yapalım?
+C stres|Yoğun bir dönemden geçiyor gibisin. Her şeyi aynı anda çözmeye çalışma?
+C mutlu|Duyduğuma çok sevindim! Güzel bir gün geçiriyormuşsun
+C selamlama|Merhabalar! Birlikte bir şeyler yapabiliriz
+C tesekkur|Sevindim, yardım etmek benim işim.
+C saka|Kedi neden bilgisayara bakmış? Fare yakalamak için tabii.
+C selamlama|Hoş geldin! Sorunu dinlemeye hazırım {ad}.
+C nasilsin|Ben iyiyim, her şey yolunda Sen neler yapıyorsun?
+C onay|Peki, başka bir şey sorabilirsin?
+C uzgun|Bunları yaşamak zor olabilir. Biraz konuşmak ister misin? Seni dinliyorum.
+C selamlama|Günaydın, hoş geldin.
+C nasilsin|Çok şükür, seninle konuşunca daha iyi oluyor Sen nasılsın?
+C oneri|Bir film izlemek istersen sevdiğin türden birkaç klasikle başlayabilirsin.
+C nasilsin|Çok iyiyim, bugün biraz yorgunum. Sen de iyi misin?
+C tesekkur|Rica ederim, bir şey daha olursa sor.
+C selamlama|Hoş geldin! Birlikte bir şeyler yapabiliriz {ad}.
+C selamlama|İyi akşamlar! Buradayım {ad}.
+C onay_nasilsin|Sevindim! Bugün neler yaptın!
+C selamlama|Selamlar! Keyifli bir gün dilerim?
+C mutlu|Duyduğuma çok sevindim! Sevinçli olman beni de mutlu ediyor.
+C selamlama|Selam, hoş geldin {ad}!
+C nasilsin|İyiyim, her şey yolunda. Senin günün nasıl geçiyor?
+C nasilsin|İyiyim sağ ol, biraz meşgulüm ama iyiyim Sen neler yapıyorsun?
+C nasilsin|Gayet iyiyim, seninle konuşunca daha iyi oluyor!
+C onay_nasilsin|Güzel duydum! Bugün seni meşgul eden bir şey var mı?
+C selamlama|Hoş geldin! Sorunu dinlemeye hazırım Ne yapalım?
+C nasilsin|İyiyim, keyifliyim. Sen de iyi misin?
+C selamlama|Selam! Birlikte bir şeyler yapabiliriz Ne yapalım?
+C uzgun|Kendini kötü hissetmen anlaşılır. Yanında olmak isterim.
+C vedalasma|Tamam, sonra görüşürüz!
+C yetenek|Sorularını yanıtlayabilirim, saat söyleyebilirim.
+C mutlu|Seni böyle görmek güzel. Seni böyle görmek bana da iyi geldi
+C stres|Yoğun bir dönemden geçiyor gibisin. Adım adım ilerleyelim.
+C oneri|Bir dizi arıyorsan hafif bir macera dizisine bakabilirsin.
+C selamlama|Merhaba {ad}! Seni görmek güzel.
+C vedalasma|Güle güle, kendine iyi bak.
+C nasilsin|Çok iyiyim, sağ ol! Sen nasılsın?
+C onay|Güzel, ne yapmak istersin.
+C selamlama|Selamün aleyküm! Neler anlatmak istersin
+C selamlama|Selamlar! Seni görmek güzel Hadi başlayalım.
+C selamlama|Selam! Birlikte bir şeyler yapabiliriz Hadi başlayalım.
+C selamlama|Hey! Bugün ne konuşalım Nasılsın?
+C tesekkur|Asıl ben teşekkür ederim, yardımcı olabildiysem ne mutlu.
+C belirsiz|Tam anlayamadım, örneklerle anlatabilir misin.
+C stres|Bu yoğunluk yıpratıcı olabilir. En önemlisinden başlamayı dene?
+C selamlama|Merhabalar! Bugün ne konuşalım Ne yapalım?
+C onay|Peki, ne yapmak istersin.
+C tesekkur|Ne demek, her zaman buradayım.
+C belirsiz|Biraz karıştı, bir örnek verir misin.
+C onay|Tamam! Başka neler konuşalım.
+C uzgun|Bu zor bir dönemmiş. Yanındayım.
+C yetenek|Notlarını tutabilirim, saat söyleyebilirim.
+C selamlama|Merhabalar! Nasılsın bugün
+C yapay_zeka|Bir yapay zekâyım, insan değilim ama sohbet etmeye çalışıyorum.
+C mutlu|Harika! Anlat bakalım neler oldu.
+C nasilsin|Ben iyiyim, bugün biraz yorgunum.
+C selamlama|Günaydın! Bugün ne konuşalım Hadi başlayalım.
+C selamlama|Selam! Sohbet etmeye hazırım Ne yapalım?
+C isim|Bana {bot_ad} diyebilirsin. Memnun oldum.
+C uzgun|Kendini kötü hissetmen anlaşılır. Bu duygu geçici olabilir.
+C yetenek|Sana şöyle yardımcı olabilirim: hesap yaparım.
+C uzgun|Canın sıkkın görünüyor. Yanındayım. Seni dinliyorum.
+C nasilsin|Fena değilim, bugün biraz yorgunum.
+C uzgun|Üzüldüğünü duyunca ben de üzüldüm. Ne oldu? Seni dinliyorum.
+C uzgun|Kendini kötü hissetmen anlaşılır. Neler oldu, biraz anlatır mısın?
+C onay_nasilsin|Bu iyi bir haber! Seni bugün ne mutlu etti?
+C oneri|Bir film izlemek istersen belgesel izlemeyi deneyebilirsin!
+C tesekkur|Sevindim, yardım etmek benim işim!
+C selamlama|Merhaba! Ne yapıyorsun!
+C onay_nasilsin|İyi olman ne güzel! Gününün nasıl geçtiğini anlatır mısın!
+C isim|Bana {bot_ad} diyebilirsin. Bir sohbet botuyum.
+C uzgun|Yalnız hissetmen çok üzücü olabilir. Bu duygu geçici olabilir?
+C uzgun|Bunları yaşamak zor olabilir. Biraz konuşmak ister misin?
+C yapay_zeka|Doğrusu, bana sorduklarını anlamaya çalışan bir sistemim.
+C onay_nasilsin|Harika! Neler yaptın bugün!
+C stres|Derin bir nefes almak işleri listeye yazmak yardımcı olabilir!
+C tesekkur|Sevindim, yine sor!
+C selamlama|Günaydın, ne haber!
+C mutlu|Seni böyle görmek güzel. Bu mutluluğun devam etsin!
+C selamlama|Hey, bugün nasılsın {ad}!
+C selamlama|Merhaba! Neler anlatmak istersin?
+C nasilsin|İyiyim sağ ol, her şey yolunda Senin halin nasıl?
+C selamlama|İyi akşamlar! Sana nasıl yardımcı olabilirim {ad}.
+C selamlama|İyi günler! Ne yapıyorsun!
+C uzgun|Zor bir gün geçirmişsin gibi. Istersen konuşabiliriz.
+C stres|Stresli hissetmen çok doğal. Önce en acil işle başlayabilirsin.
+C vedalasma|Sonra görüşürüz, iyi geceler!
+C oneri|Okumak istersen kısa bir belgesel düşünebilirsin.
+C selamlama|Selam! Ne var ne yok?
+C tesekkur|Asıl ben teşekkür ederim, buradayım.
+C nasilsin|Çok iyiyim, teşekkür ederim! Sen de iyi misin?
+C onay|Tamam! Bir şey sormak ister misin.
+C anlamsiz|Yazım biraz karışık görünüyor, başka kelimelerle anlatır mısın.
+C nasilsin|Bende iyi, her şey düzenli gidiyor!
+C stres|Bu aralar çok baskı altındasın gibi. Neler seni zorluyor
+C nasilsin|Fena değilim, bugün biraz yorgunum. Senin günün nasıl geçiyor?
+C isim|Bana {bot_ad} diyebilirsin. Bir sohbet botuyum. Sen nasılsın?
+C selamlama|Günaydın! Sorunu dinlemeye hazırım Sana bir şey sormak ister misin?
+C yetenek|Sana şöyle yardımcı olabilirim: not tutarım.
+C vedalasma|Tamam, yine bekleriz.
+C selamlama|Hey! Bugün nasıl gidiyor.
+C belirsiz|Bunu tam çözemedim, örneklerle anlatabilir misin.
+C nasilsin|Fena değilim, her şey yolunda.
+C selamlama|Selamlar! Birlikte bir şeyler yapabiliriz Hadi başlayalım.
+C selamlama|Merhabalar! Sorunu dinlemeye hazırım Ne dersin?
+C selamlama|Merhaba! Sana nasıl yardımcı olabilirim Sana bir şey sormak ister misin?
+C selamlama|Günaydın! Bugün ne konuşalım Ne yapalım?
+C selamlama|Selamlar! Birlikte bir şeyler yapabiliriz Ne yapalım?
+C selamlama|Hoş geldin! Neler yapmak istersin Sana bir şey sormak ister misin?
+C selamlama|Selamlar! Bugün ne konuşalım Ne dersin?
+C uzgun|Yalnız hissetmen çok üzücü olabilir. Bunu paylaşmak iyi gelebilir.
+C nasilsin|Çok şükür, seninle konuşunca daha iyi oluyor!
+C nasilsin|İyiyim sağ ol, seninle konuşunca daha iyi oluyor Sen nasılsın?
+C selamlama|Merhabalar! Neler yapmak istersin Nasılsın?
+C selamlama|Günaydın! Buradayım {ad}.
+C vedalasma|Sonra görüşürüz, kendine iyi bak {ad}!
+C nasilsin|Çok iyiyim, sohbet etmek bana iyi geliyor. Sen nasılsın?
+C yetenek|Neler yapabileceğimi söyleyeyim: öneri veririm.
+C selamlama|Merhaba, hoş geldin!
+C nasilsin|Ben iyiyim, sohbet etmek bana iyi geliyor. Bugün neler yaptın?
+C selamlama|Günaydın! Sana nasıl yardımcı olabilirim Nasılsın?
+C selamlama|Merhaba! Ne yapmak istediğini söyle, birlikte bakalım.
+C nasilsin|Ben iyiyim, keyifliyim. Sen nasıl hissediyorsun?
+C yetenek|Sana şöyle yardımcı olabilirim: bilgi sorularına bakarım.
+C yapay_zeka|Evet, bana sorduklarını anlamaya çalışan bir sistemim!
+C selamlama|Merhabalar! Ne var ne yok?
+C tesekkur|Bir şey değil, yardımcı olabildiğime sevindim
+C selamlama|Hey! Sorunu dinlemeye hazırım
+C anlamsiz|Mesajın tam anlaşılmadı, başka türlü anlatır mısın.
+C tesekkur|Ne güzel, tekrar sormaktan çekinme {ad}!
+C belirsiz|Ne demek istediğini anlamadım, biraz daha net yazar mısın.
+C onay|Tamam! Ne konuşmak istersin.
+C selamlama|Selam! Buradayım Ne yapalım?
+C selamlama|Hoş geldin! Seni görmek güzel Nasılsın?
+C uzgun|Zor bir gün geçirmişsin gibi. Ne oldu, anlatmak ister misin
+C onay|Tamam! Devam edelim.
+C vedalasma|Görüşürüz, yarın yine konuşuruz!
+C nasilsin|Gayet iyiyim, biraz meşgulüm ama iyiyim.
+C anlamsiz|Bunu tam anlayamadım, başka türlü anlatır mısın?
+C saka|Kodum hatasız değil ama benim bir espri anlayışım var.
+C isim|Benim adım {bot_ad}. Seninle sohbet etmek için buradayım.
+C onay|Tamam, başka bir şey sorabilirsin!
+C mutlu|Bu harika bir haber! Bu mutluluğun devam etsin!
+C vedalasma|Görüşmek üzere, iyi günler dilerim.
+C selamlama|İyi akşamlar! Sohbet etmeye hazırım Nasılsın?
+C nasilsin|İyiyim, sağ ol! Senin günün nasıl geçiyor?
+C nasilsin|Fena değilim, sağ ol! Senin günün nasıl geçiyor?
+C nasilsin|İyiyim, sohbet etmek bana iyi geliyor.
+C nasilsin|Fena değilim, teşekkür ederim!
+C selamlama|Hey! Birlikte bir şeyler yapabiliriz Ne dersin?
+C selamlama|Selamün aleyküm! Yanındayım, anlat
+C saka|Bir klavye neden yorulmuş? Çok fazla tuşa basılmış.
+C yapay_zeka|Doğrusu, bir bilgisayar programıyım!
+C selamlama|Merhabalar! Seni görmek güzel Hadi başlayalım.
+C selamlama|Selamün aleyküm! Ne var ne yok?
+C isim|Bana ai da diyebilirsin. Sana nasıl hitap edeyim? Sen nasılsın?
+C selamlama|Selam! Seni görmek güzel Sana bir şey sormak ister misin?
+C oneri|Bir film izlemek istersen kısa ve iyi puanlı bir komedi deneyebilirsin.
+C selamlama|Merhaba, ne haber?
+C tesekkur|Sevindim, her zaman buradayım!
+C stres|Stresli hissetmen çok doğal. Neler seni zorluyor
+C nasilsin|İyiyim, her şey yolunda. Sen nasılsın?
+C belirsiz|Tam anlayamadım, biraz daha açar mısın.
+C yetenek|Sohbet edebilirim, öneriler sunabilirim.
+C onay|Olur, devam edelim?
+C onay_nasilsin|İyi olman ne güzel! Bugün seni meşgul eden bir şey var mı.
+C anlamsiz|Yazım biraz karışık görünüyor, başka kelimelerle anlatır mısın?
+C selamlama|Günaydın! Neler yapmak istersin Nasılsın?
+C selamlama|Günaydın! Ne yapıyorsun?
+C stres|Derin bir nefes almak kısa bir mola iyi gelebilir!
+C selamlama|Merhaba! Seninle konuşmak güzel
+C selamlama|Hey! Bugün nasıl gidiyor
+C vedalasma|Sonra görüşürüz, kendine dikkat et.
+C uzgun|Bunu duyduğuma üzüldüm. Istersen konuşabiliriz
+C nasilsin|Ben iyiyim, bugün biraz yorgunum. Sen de iyi misin?
+C onay|Peki! Ne konuşmak istersin?
+C selamlama|Selamlar! Neler anlatmak istersin?
+C nasilsin|Ben de iyiyim, bugün biraz düşünceliyim, sen nasılsın?
+C yapay_zeka|Evet, bana sorduklarını anlamaya çalışan bir sistemim.
+C oneri|Bir dizi arıyorsan sevdiğin türden birkaç klasikle başlayabilirsin!
+C selamlama|İyi akşamlar! Sorunu dinlemeye hazırım Ne dersin?
+C anlamsiz|Ne yazmak istediğini anlayamadım, tekrar yazar mısın?
+C anlamsiz|Bu mesajı çözemedim, tekrar yazar mısın.
+C selamlama|Selamün aleyküm! Bugün nasıl gidiyor.
+C tesekkur|Rica ederim, her zaman buradayım.
+C nasilsin|Fena değilim, sohbet etmek bana iyi geliyor. Senin günün nasıl geçiyor?
+C tesekkur|Ne demek, yine sor
+C tesekkur|Asıl ben teşekkür ederim, bir şey daha olursa sor {ad}.
+C yetenek|Sohbet edebilirim, saat söyleyebilirim.
+C vedalasma|Güle güle, yine bekleriz!
+C vedalasma|Tamam, iyi geceler {ad}!
+C selamlama|Günaydın! Seni görmek güzel Sana bir şey sormak ister misin?
+C uzgun|Moralin bozuk gibi. Ne oldu?
+C nasilsin|Ben iyiyim, sağ ol! Senin günün nasıl geçiyor?
+C uzgun|Canın sıkkın görünüyor. Bu da geçecek. Seni dinliyorum.
+C selamlama|Merhabalar! Neler anlatmak istersin?
+C selamlama|Merhabalar! Birlikte bir şeyler yapabiliriz Nasılsın?
+C stres|Bu aralar çok baskı altındasın gibi. Her şeyi aynı anda çözmeye çalışma
+C selamlama|İyi günler! Keyifli bir gün dilerim
+C mutlu|Duyduğuma çok sevindim! Güzel bir gün geçiriyormuşsun.
+C belirsiz|Biraz belirsiz kaldı, örneklerle anlatabilir misin?
+C belirsiz|Bu ifadeyi çözemedim, daha açık anlatır mısın.
+C oneri|Hafif bir macera dizisi iyi gelebilir, bölümleri kısa olur.
+C nasilsin|İyiyim, her şey yolunda. Sen nasıl hissediyorsun?
+C selamlama|Günaydın! Buradayım
+C isim|Benim adım {bot_ad}, memnun oldum. Ne istersen sorabilirsin.
+C selamlama|İyi akşamlar! Sorunu dinlemeye hazırım
+C tesekkur|Asıl ben teşekkür ederim, tekrar sormaktan çekinme.
+C anlamsiz|Bunu tam anlayamadım, biraz açar mısın.
+C tesekkur|Asıl ben teşekkür ederim, yardımcı olabildiysem ne mutlu {ad}!
+C selamlama|Selam! Neler yapmak istersin
+C mutlu|Bu harika bir haber! Anlat bakalım neler oldu!
+C selamlama|Hoş geldin! Birlikte bir şeyler yapabiliriz
+C nasilsin|Gayet iyiyim, her şey yolunda. Sen nasıl hissediyorsun?
+C onay|Harika! Devam edelim.
+C onay|Tamam, devam edelim.
+C onay|Anladım! Ne konuşmak istersin?
+C nasilsin|Gayet iyiyim, teşekkür ederim! Sen nasılsın?
+C stres|Stresli hissetmen çok doğal. Önce en acil işle başlayabilirsin
+C onay|Peki! Başka neler konuşalım.
+C isim|Bana ai da diyebilirsin. Memnun oldum.
+C selamlama|İyi akşamlar! Neler yapmak istersin Ne dersin?
+C belirsiz|Bunu tam anladığımdan emin değilim, daha açık anlatır mısın.
+C uzgun|Canın sıkkın görünüyor. Istersen anlatabilirsin.
+C selamlama|Selamlar! Buradayım Sana bir şey sormak ister misin?
+C nasilsin|İyiyim, bugün biraz yorgunum. Sen nasıl hissediyorsun?
+C stres|Kendine biraz zaman tanımak için bir bardak su içip dinlenebilirsin.
+C selamlama|Günaydın! Sana nasıl yardımcı olabilirim
+C onay|Harika! Devam edelim?
+C onay|Güzel, ne yapmak istersin!
+C selamlama|Selamlar! Bugün nasıl gidiyor!
+C yetenek|Notlarını tutabilirim, hesap yapabilirim!
+C nasilsin|İyiyim sağ ol, biraz meşgulüm ama iyiyim Senin halin nasıl?
+C nasilsin|Çok şükür, bugün keyifliyim Sen neler yapıyorsun?
+C nasilsin|Fena değilim, teşekkür ederim! Sen nasıl hissediyorsun?
+C uzgun|Bunları yaşamak zor olabilir. Yanındayım.
+C nasilsin|Fena sayılmam, bugün keyifliyim Senin halin nasıl?
+C oneri|Bu akşam sakin bir şey istiyorsan kısa ve iyi puanlı bir komedi deneyebilirsin.
+C anlamsiz|Bunu tam anlayamadım, başka türlü anlatır mısın.
+C selamlama|İyi günler! Bugün nasıl gidiyor
+C belirsiz|Bunu tam çözemedim, örneklerle anlatabilir misin?
+C mutlu|Seni böyle görmek güzel. Bu mutluluğun devam etsin
+C nasilsin|Fena değilim, bugün biraz yorgunum. Sen nasıl hissediyorsun?
+C selamlama|Hey, hoş geldin?
+C yapay_zeka|Doğrusu, insan değil, bir yazılımım.
+C selamlama|Merhabalar! Sana nasıl yardımcı olabilirim Hadi başlayalım.
+C selamlama|Günaydın! Sohbet etmeye hazırım Ne yapalım?
+C nasilsin|Gayet iyiyim, keyifliyim. Sen nasılsın?
+C onay|Tamam! Başka neler konuşalım?
+C onay_nasilsin|Harika! Neler yaptın bugün?
+C selamlama|Hoş bulduk! Ne yapıyorsun?
+C nasilsin|Çok şükür, her şey yolunda Senin halin nasıl?
+C selamlama|Selam, hoş geldin?
+C nasilsin|Fena sayılmam, biraz meşgulüm ama iyiyim Sen nasılsın?
+C selamlama|Selamün aleyküm! Ne var ne yok!
+C selamlama|İyi akşamlar! Seni görmek güzel Sana bir şey sormak ister misin?
+C stres|Bu aralar çok baskı altındasın gibi. Kısa bir mola vermeyi dene?
+C tesekkur|Sevindim, bir şey daha olursa sor.
+C stres|Kendine biraz zaman tanımak için bir bardak su içip dinlenebilirsin!
+C selamlama|Merhaba! Keyifli bir gün dilerim!
+C selamlama|Selam! Sohbet etmeye hazırım Ne dersin?
+C selamlama|Selamlar! Neler anlatmak istersin.
+C vedalasma|Hoşça kal, yine bekleriz {ad}!
+C stres|Bu aralar çok baskı altındasın gibi. Önce en acil işle başlayabilirsin.
+C selamlama|Selamlar, hoş geldin.
+C onay|Güzel, başka bir şey sorabilirsin.
+C vedalasma|Kendine iyi bak, sana iyi şanslar.
+C stres|Kendini yorgun hissediyor olabilirsin. Birlikte sıraya koyabiliriz.
+C stres|Her şeyi aynı anda çözmeye çalışma, adım adım gidelim.
+C selamlama|Merhaba! Sorunu dinlemeye hazırım Ne yapalım?
+C nasilsin|Ben de iyiyim, her şey düzenli gidiyor.
+C stres|Bu yoğunluk yıpratıcı olabilir. Birlikte sıraya koyabiliriz?
+C selamlama|Merhaba! Neler yapmak istersin Sana bir şey sormak ister misin?
+C selamlama|Selamlar! Bugün ne konuşalım
+C nasilsin|Fena sayılmam, bugün keyifliyim Sen nasılsın?
+C nasilsin|Gayet iyiyim, biraz meşgulüm ama iyiyim Sen neler yapıyorsun?
+C onay|Olur, devam edelim.
+C vedalasma|Hoşça kal, sana iyi şanslar!
+C selamlama|Selam! Bugün nasıl gidiyor?
+C tesekkur|Bir şey değil, bir şey daha olursa sor {ad}.
+C nasilsin|Ben de iyiyim, seninle sohbet etmek güzel.
+C saka|Neden tavuk yolun karşısına geçmiş? Çünkü her zaman bir bağımlılığı varmış.
+C selamlama|Merhabalar! Sorunu dinlemeye hazırım Sana bir şey sormak ister misin?
+C selamlama|Merhaba! Birlikte bir şeyler yapabiliriz
+C nasilsin|Fena değilim, keyifliyim. Senin günün nasıl geçiyor?
+C tesekkur|Sevindim, bir şey daha olursa sor {ad}.
+C tesekkur|Ne güzel, yardımcı olabildiysem ne mutlu {ad}!
+C onay|Güzel! Sana nasıl yardımcı olabilirim?
+C nasilsin|Ben iyiyim, seninle konuşunca daha iyi oluyor Senin halin nasıl?
+C nasilsin|Çok iyiyim, keyifliyim. Senin günün nasıl geçiyor?
+C selamlama|Selamlar! Seni görmek güzel
+C selamlama|Merhabalar! Keyifli bir gün dilerim?
+C selamlama|Selamlar, bir şey mi lazım {ad}!
+C onay|Tamam, anlaşıldı. Başka neler konuşalım?
+C selamlama|Merhabalar! Sohbet etmeye hazırım Ne yapalım?
+C nasilsin|Çok iyiyim, keyifliyim. Sen nasıl hissediyorsun?
+C nasilsin|Ben de iyiyim, sen de iyi ol!
+C stres|Bu aralar çok baskı altındasın gibi. Adım adım ilerleyelim.
+C saka|Kodum hatasız değil ama çünkü her zaman bir bağımlılığı varmış?
+C selamlama|Selam! Sohbet etmeye hazırım {ad}.
+C selamlama|Günaydın! Yanındayım, anlat
+C nasilsin|Ben iyiyim, seninle konuşunca daha iyi oluyor Sen nasılsın?
+C nasilsin|Fena değilim, her şey yolunda. Sen nasıl hissediyorsun?
+C onay|Güzel! Ne konuşmak istersin?
+C uzgun|Bunları yaşamak zor olabilir. Bu da geçecek.
+C uzgun|Moralin bozuk gibi. Ne oldu? Seni dinliyorum.
+C selamlama|Hoş geldin! Seni görmek güzel
+C belirsiz|Ne demek istediğini tam çözemedim.
+C selamlama|Merhaba, neler oluyor!
+C selamlama|Selamlar! Bugün nasıl gidiyor
+C onay_nasilsin|Bu iyi bir haber! Seni bugün ne mutlu etti!
+C mutlu|Bu çok güzel! Bu güzel anı paylaşmak istersen dinlerim!
+C vedalasma|Görüşürüz, iyi günler.
+C selamlama|Merhaba! Sorunu dinlemeye hazırım Nasılsın?
+C nasilsin|İyiyim, teşekkür ederim! Sen nasılsın?
+C vedalasma|Güle güle, iyi günler dilerim!
+C selamlama|Selamlar! Neler yapmak istersin Ne yapalım?
+C nasilsin|Çok iyiyim, sohbet etmek bana iyi geliyor.
+C nasilsin|İyiyim, keyifliyim. Sen nasıl hissediyorsun?
+C tesekkur|Bir şey değil, her zaman buradayım {ad}.
+C nasilsin|İyiyim sağ ol, bugün keyifliyim.
+C selamlama|Günaydın, neler konuşalım?
+C mutlu|Bu harika bir haber! Anlat bakalım neler oldu.
+C nasilsin|Gayet iyiyim, bugün biraz yorgunum. Sen de iyi misin?
+C selamlama|Selamün aleyküm! Ne yapıyorsun?
+C selamlama|Merhabalar! Ne var ne yok
+C nasilsin|Gayet iyiyim, teşekkür ederim!
+C yapay_zeka|Kısaca, ben bir yapay zeka asistanıyım.
+C vedalasma|Görüşmek üzere, kendine iyi bak!
+C vedalasma|Görüşmek üzere, iyi geceler!
+C vedalasma|Hoşça kal, yarın yine konuşuruz.
+C nasilsin|İyiyim sağ ol, bugün keyifliyim!
+C selamlama|Selamlar! Sohbet etmeye hazırım Ne yapalım?
+C yetenek|Neler yapabileceğimi söyleyeyim: bilgi sorularına bakarım!
+C nasilsin|İyiyim, keyifliyim. Bugün neler yaptın?
+C selamlama|Merhabalar! Bugün nasıl gidiyor
+C mutlu|Harika! Bu mutluluğun devam etsin.
+C onay|Güzel! Başka neler konuşalım?
+C tesekkur|Çok sevindim, işine yaradıysa ne güzel {ad}!
+C selamlama|Hoş geldin! Neler yapmak istersin
+C yapay_zeka|Doğrusu, ben bir insan değilim, bir yazılım programıyım!
+C nasilsin|Ben iyiyim, sohbet etmek bana iyi geliyor. Sen nasılsın?
+C nasilsin|Ben de keyifliyim, bugün biraz düşünceliyim!
+C tesekkur|Her zaman, tekrar sormaktan çekinme!
+C nasilsin|Gayet iyiyim, biraz meşgulüm ama iyiyim Sen nasılsın?
+C uzgun|Zor bir gün geçirmişsin gibi. Ne oldu, anlatmak ister misin?
+C onay|Tamam! Sana nasıl yardımcı olabilirim.
+C uzgun|Bunu duyduğuma üzüldüm. Ne oldu, anlatmak ister misin?
+C yetenek|Notlarını tutabilirim, birkaç küçük şeyi hatırlayabilirim!
+C selamlama|Hoş geldin! Sana nasıl yardımcı olabilirim Hadi başlayalım.
+C selamlama|Selamlar, hoş geldin?
+C mutlu|Güzel bir gün geçiriyormuşsun, ne güzel.
+C oneri|Bugün keyifli bir şey denemek istersen hafif bir komedi iyi gelebilir.
+C vedalasma|Güle güle, iyi günler!
+C oneri|Bir dizi arıyorsan kısa ve iyi puanlı bir komedi deneyebilirsin.
+C onay_nasilsin|Harika! Bugün nasıl geçiyor peki!
+C nasilsin|Çok şükür, bugün keyifliyim!
+C onay|Tamam! Sana nasıl yardımcı olabilirim?
+C selamlama|Selamlar! Sohbet etmeye hazırım Ne dersin?
+C belirsiz|Bu ifadeyi çözemedim, bir örnek verir misin.
+C yetenek|Yapabildiklerim şunlar: sohbet ederim.
+C selamlama|Selam! Neler yapmak istersin {ad}.
+C mutlu|Harika! Bu mutluluğun devam etsin
+C selamlama|İyi akşamlar! Sana nasıl yardımcı olabilirim Sana bir şey sormak ister misin?
+C oneri|Bugün keyifli bir şey denemek istersen kısa bir belgesel düşünebilirsin.
+C isim|Bana {bot_ad} diyebilirsin. Sana nasıl hitap edeyim? Sen nasılsın?
+C vedalasma|Kendine iyi bak, iyi uykular!
+C selamlama|Merhaba! Neler anlatmak istersin
+C onay|Anladım! Bir şey sormak ister misin.
+C selamlama|Merhaba! Neler yapmak istersin Hadi başlayalım.
+C anlamsiz|Yazım biraz karışık görünüyor, tekrar yazar mısın.
+C yetenek|Sorularını yanıtlayabilirim, birkaç küçük şeyi hatırlayabilirim!
+C vedalasma|Güle güle, iyi uykular!
+C nasilsin|Çok iyiyim, bugün biraz yorgunum. Sen nasılsın?
+C uzgun|Bu zor bir dönemmiş. Istersen anlatabilirsin. Seni dinliyorum.
+C nasilsin|Çok iyiyim, her şey yolunda. Senin günün nasıl geçiyor?
+C tesekkur|Asıl ben teşekkür ederim, bir şey daha olursa sor
+C selamlama|Hey! Seni görmek güzel Ne dersin?
+C selamlama|İyi günler! Ne var ne yok
+C selamlama|Selam, neler konuşalım?
+C uzgun|Üzüldüğünü duyunca ben de üzüldüm. Ne oldu?
+C selamlama|Selamlar, bir şey mi lazım!
+C saka|Neden tavuk yolun karşısına geçmiş? Yolun öbür tarafında hata ayıklaması varmış
+C tesekkur|Bir şey değil, yardım etmek benim işim {ad}.
+C onay_nasilsin|İyi olman ne güzel! Bugün nasıl gidiyor?
+C onay|Harika! Bir şey sormak ister misin.
+C yapay_zeka|Doğrusu, konuşmalarımı bir makine öğrenmesi modeliyle yanıtlıyorum.
+C selamlama|Günaydın! Sana nasıl yardımcı olabilirim Ne yapalım?
+C belirsiz|Biraz belirsiz kaldı, biraz daha açar mısın?
+C uzgun|Moralin bozuk gibi. Biraz konuşmak ister misin?
+C onay|Peki, başka bir şey sorabilirsin!
+C selamlama|Günaydın! Ne var ne yok!
+C onay|Harika! Başka neler konuşalım.
+C saka|Bir programcı neden yalnız kalmamış? Bir hata ayıklamayı bitirmek için.
+C selamlama|Hey! Ne var ne yok
+C vedalasma|Sonra görüşürüz, kendine iyi bak!
+C isim|Ben {bot_ad}, sana yardımcı olmak için buradayım. Ne yapmak istersin?
+C nasilsin|Gayet iyiyim, her şey yolunda Senin halin nasıl?
+C mutlu|Ne güzel! Anlat bakalım neler oldu!
+C stres|Nefes almak için küçük adımlarla ilerleyebilirsin!
+C yapay_zeka|Evet, ben bir yapay zeka sohbet botuyum.
+C selamlama|Selamlar! Ne var ne yok.
+C onay_nasilsin|İyi olman ne güzel! Gününün nasıl geçtiğini anlatır mısın.
+C selamlama|Selam, ne haber.
+C tesekkur|Rica ederim, bir şey daha olursa sor {ad}.
+C nasilsin|İyiyim, sohbet etmek bana iyi geliyor. Sen?
+C onay_nasilsin|Duymak güzel! Neler yaptın bugün!
+C onay|Güzel! Bir şey sormak ister misin?
+C selamlama|İyi akşamlar! Bugün ne konuşalım Sana bir şey sormak ister misin?
+C onay_nasilsin|Duymak güzel! Seni bugün ne mutlu etti?
+C selamlama|İyi günler! Seninle konuşmak güzel?
+C yetenek|Hesap yapabilirim, birkaç küçük şeyi hatırlayabilirim.
+C selamlama|Hoş geldin! Birlikte bir şeyler yapabiliriz Ne yapalım?
+C yapay_zeka|Bana sorduklarını anlamaya çalışan bir sistemim.
+C mutlu|Harika! Güzel bir gün geçiriyormuşsun
+C tesekkur|Bir şey değil, yine sor.
+C selamlama|Selamlar! Buradayım {ad}.
+C belirsiz|Ne demek istediğini anlamadım, biraz daha net yazar mısın?
+C tesekkur|Rica ederim, yine sor.
+C selamlama|Selamün aleyküm! Keyifli bir gün dilerim?
+C tesekkur|Asıl ben teşekkür ederim, işine yaradıysa ne güzel.
+C selamlama|Hoş geldin! Bugün ne konuşalım Hadi başlayalım.
+C selamlama|Merhaba! Sohbet etmeye hazırım Nasılsın?
+C nasilsin|Gayet iyiyim, teşekkür ederim! Senin günün nasıl geçiyor?
+C tesekkur|Her zaman, buradayım!
+C yetenek|Notlarını tutabilirim, öneriler sunabilirim.
+C onay_nasilsin|İyi olman ne güzel! Bugün nasıl gidiyor!
+C onay|Peki! Bir şey sormak ister misin?
+C isim|Benim adım {bot_ad}, memnun oldum. İstersen adımı değiştirebilirsin. Nasıl yardımcı olabilirim?
+C uzgun|Bunu duyduğuma üzüldüm. Yanındayım, anlatabilirsin?
+C isim|Adım {bot_ad}. İstersen bana başka bir isim verebilirsin. Sen nasılsın?
+C vedalasma|Görüşürüz, yarın yine konuşuruz.
+C mutlu|Ne güzel! Güzel bir gün geçiriyormuşsun.
+C saka|Bir programcı neden yalnız kalmamış? Benim bir espri anlayışım var
+C vedalasma|Kendine iyi bak, iyi günler!
+C belirsiz|Bu ifadeyi çözemedim, ne demek istediğini yazar mısın?
+C nasilsin|Bende iyi, bugün biraz düşünceliyim, sen nasılsın?
+C nasilsin|Fena sayılmam, her şey yolunda.
+C anlamsiz|Ne demek istediğini çözemedim, tekrar yazar mısın?
+C yapay_zeka|Kısaca, bir dil modeli üzerine kurulu bir sohbet botuyum.
+C yetenek|Yapabildiklerim şunlar: bilgi sorularına bakarım.
+C selamlama|Selamlar, neler konuşalım.
+C selamlama|Selamlar! Neler yapmak istersin
+C selamlama|Merhaba! Seninle konuşmak güzel.
+C uzgun|Bunları yaşamak zor olabilir. Ne oldu?
+C saka|Neden tavuk yolun karşısına geçmiş? Yolun öbür tarafında hata ayıklaması varmış.
+C nasilsin|Çok iyiyim, sohbet etmek bana iyi geliyor. Sen de iyi misin?
+C yapay_zeka|Evet, bir dil modeli üzerine kurulu bir sohbet botuyum.
+C onay|Peki, devam edelim!
+C mutlu|Seni böyle görmek güzel. Anlat bakalım neler oldu
+C selamlama|Merhaba! Sorunu dinlemeye hazırım {ad}.
+C selamlama|Günaydın! Neler anlatmak istersin
+C yetenek|Sana şöyle yardımcı olabilirim: bilgi sorularına bakarım!
+C selamlama|Selam! Birlikte bir şeyler yapabiliriz Ne dersin?
+C mutlu|Sevindim! Bu güzel anı paylaşmak istersen dinlerim.
+C tesekkur|Bir şey değil, yardım etmek benim işim.
+C onay|Peki! Sana nasıl yardımcı olabilirim?
+C mutlu|Bu harika bir haber! Bu mutluluğun devam etsin.
+C tesekkur|Bir şey değil, bir şey daha olursa sor!
+C onay|Harika! Bir şey sormak ister misin?
+C selamlama|Hey! Yanındayım, anlat!
+C nasilsin|Çok şükür, seninle konuşunca daha iyi oluyor.
+C selamlama|Günaydın, hoş geldin!
+C onay|Tamam, hazırım.
+C isim|Benim adım {bot_ad}. İstersen bana başka bir isim verebilirsin.
+C uzgun|Canın sıkkın görünüyor. Biraz konuşmak ister misin?
+C isim|Bana ai da diyebilirsin. İstersen bana başka bir isim verebilirsin. Sen nasılsın?
+C stres|Yoğun bir dönemden geçiyor gibisin. Önce en acil işle başlayabilirsin.
+C nasilsin|Gayet iyiyim, bugün keyifliyim.
+C mutlu|Bu çok güzel! Iyi hissetmek harika!
+C uzgun|Bu zor bir dönemmiş. Bu da geçecek. Seni dinliyorum.
+C saka|Kodum hatasız değil ama Yolun öbür tarafında hata ayıklaması varmış.
+C tesekkur|Her zaman, buradayım.
+C selamlama|Merhabalar! Keyifli bir gün dilerim.
+C vedalasma|Kolay gelsin, iyi günler!
+C oneri|Okumak istersen yeni bir müzik denemek güzel olabilir!
+C selamlama|Günaydın! Sorunu dinlemeye hazırım Nasılsın?
+C onay_nasilsin|Duymak güzel! Bugün nasıl geçiyor peki!
+C selamlama|Günaydın, bir şey mi lazım.
+C selamlama|Hoş geldin! Neler yapmak istersin Ne dersin?
+C yapay_zeka|Aslında, bana sorduklarını anlamaya çalışan bir sistemim.
+C yetenek|Yapabildiklerim şunlar: öneri veririm.
+C vedalasma|Kendine iyi bak, yarın yine konuşuruz.
+C vedalasma|Hoşça kal, sana iyi şanslar.
+C tesekkur|Sevindim, bir şey daha olursa sor
+C yapay_zeka|Evet, insan değil, bir yazılımım!
+C belirsiz|Ne kastettiğini tam kavrayamadım, tekrar anlatır mısın?
+C selamlama|Günaydın! Yanındayım, anlat.
+C selamlama|Selamlar! Bugün nasıl gidiyor?
+C anlamsiz|Bu kelimeleri bir araya getiremedim, başka kelimelerle anlatır mısın?
+C selamlama|Merhaba! Birlikte bir şeyler yapabiliriz Ne yapalım?
+C nasilsin|İyiyim, sağ ol! Sen nasılsın?
+C nasilsin|Gayet iyiyim, teşekkür ederim! Sen nasıl hissediyorsun?
+C stres|Yoğun bir dönemden geçiyor gibisin. Kısa bir mola vermeyi dene
+C stres|Stresli hissetmen çok doğal. Kısa bir mola vermeyi dene
+C nasilsin|Gayet iyiyim, seninle konuşunca daha iyi oluyor Senin halin nasıl?
+C isim|Ben {bot_ad}, sana yardımcı olmak için buradayım. İstersen adımı değiştirebilirsin. Nasıl yardımcı olabilirim?
+C selamlama|Selam! Nasılsın bugün!
+C stres|Yoğun bir dönemden geçiyor gibisin. Her şeyi aynı anda çözmeye çalışma.
+C tesekkur|Rica ederim, bir şey daha olursa sor!
+C tesekkur|Ne demek, yardım etmek benim işim
+C yapay_zeka|Kısaca, bir dil modeli üzerine kurulu bir sohbet botuyum!
+C yapay_zeka|Doğrusu, bir dil modeli üzerine kurulu bir sohbet botuyum!
+C belirsiz|Biraz karıştı, bir örnek verir misin?
+C nasilsin|Fena sayılmam, seninle konuşunca daha iyi oluyor.
+C uzgun|Üzüldüğünü duyunca ben de üzüldüm. Yanındayım.
+C tesekkur|Ne demek, her zaman buradayım
+C isim|Adım {bot_ad}. İstersen bana başka bir isim verebilirsin.
+C nasilsin|Bende iyi, seninle sohbet etmek güzel, sen nasılsın?
+C selamlama|Selam, ne haber {ad}!
+C nasilsin|İyiyim, teşekkür ederim! Sen nasıl hissediyorsun?
+C tesekkur|Ne güzel, yardımcı olabildiysem ne mutlu.
+C saka|Bir programcı neden yalnız kalmamış? Çünkü her zaman bir bağımlılığı varmış
+C nasilsin|Ben iyiyim, sohbet etmek bana iyi geliyor. Sen de iyi misin?
+C selamlama|Merhaba, bugün nasılsın?
+C anlamsiz|Mesajın tam anlaşılmadı, başka türlü anlatır mısın?
+C vedalasma|Görüşmek üzere, yine bekleriz!
+C mutlu|Bu çok güzel! Enerjin yerinde görünüyor.
+C saka|Neden tavuk yolun karşısına geçmiş? Çünkü her zaman bir bağımlılığı varmış
+C isim|Adım {bot_ad}. Sana nasıl hitap edeyim? Sen nasılsın?
+C yapay_zeka|Ben bir yazılımım, bir sohbet sistemiyim.
+C selamlama|Merhaba! Neler yapmak istersin Nasılsın?
+C selamlama|Günaydın! Ne yapıyorsun!
+C selamlama|Günaydın! Keyifli bir gün dilerim?
+C selamlama|Günaydın! Seni görmek güzel Hadi başlayalım.
+C nasilsin|Fena sayılmam, bugün keyifliyim.
+C selamlama|Merhabalar! Sohbet etmeye hazırım Sana bir şey sormak ister misin?
+C oneri|Bugün keyifli bir şey denemek istersen kısa bir belgesel düşünebilirsin!
+C oneri|Bir kitap arıyorsan belgesel izlemeyi deneyebilirsin!
+C belirsiz|Bunu tam anladığımdan emin değilim, bir örnek verir misin.
+C mutlu|Harika! Anlat bakalım neler oldu
+C stres|Yoğun bir dönemden geçiyor gibisin. Önce en acil işle başlayabilirsin
+C vedalasma|Tamam, yine bekleriz {ad}!
+C selamlama|Selam! Buradayım Ne dersin?
+C belirsiz|Ne demek istediğini anlamadım, biraz daha açar mısın?
+C selamlama|Selam! Keyifli bir gün dilerim.
+C yetenek|Sana şöyle yardımcı olabilirim: sohbet ederim!
+C vedalasma|Sonra görüşürüz, yine bekleriz!
+C onay|Anladım, başka bir şey sorabilirsin.
+C nasilsin|Fena değilim, keyifliyim. Sen de iyi misin?
+C selamlama|Hoş geldin! Sohbet etmeye hazırım Sana bir şey sormak ister misin?
+C isim|Bana Foxia diyebilirsin.
+C selamlama|Hey! Buradayım, anlat bakalım.
+C stres|Bu yoğunluk yıpratıcı olabilir. Bir kahve molası iyi gelebilir.
+C tesekkur|Asıl ben teşekkür ederim, işine yaradıysa ne güzel {ad}!
+C selamlama|Selam! Seni görmek güzel Ne yapalım?
+C nasilsin|Fena sayılmam, biraz meşgulüm ama iyiyim.
+C nasilsin|Ben de iyiyim, sen de iyi ol, sen nasılsın?
+C oneri|Bir kitap arıyorsan kısa ve iyi puanlı bir komedi deneyebilirsin.
+C uzgun|Moralin bozuk gibi. Istersen anlatabilirsin.
+C saka|Bir programcı neden yalnız kalmamış? Çünkü her zaman bir bağımlılığı varmış.
+C selamlama|Hey! Sohbet etmeye hazırım Hadi başlayalım.
+C selamlama|Hoş bulduk! Neler anlatmak istersin
+C selamlama|İyi günler! Neler anlatmak istersin!
+C nasilsin|Çok iyiyim, keyifliyim.
+C yetenek|Hesap yapabilirim, öneriler sunabilirim.
+C tesekkur|Ne demek, yine sor!
+C tesekkur|Asıl ben teşekkür ederim, yardımcı olabildiğime sevindim
+C nasilsin|Ben iyiyim, sağ ol! Sen nasıl hissediyorsun?
+C onay_nasilsin|Duymak güzel! Seni bugün ne mutlu etti!
+C oneri|Bir dizi arıyorsan hafif bir macera dizisine bakabilirsin!
+C belirsiz|Biraz belirsiz kaldı, başka türlü anlatır mısın?
+C onay|Peki! Başka neler konuşalım?
+C selamlama|Hoş geldin! Bugün ne konuşalım
+C stres|Bu aralar çok baskı altındasın gibi. Adım adım ilerleyelim
+C onay|Olur, devam edelim!
+C selamlama|Merhabalar! Bugün ne konuşalım Hadi başlayalım.
+C selamlama|Merhaba! Neler yapmak istersin Ne dersin?
+C isim|Benim adım {bot_ad}. Sana nasıl hitap edeyim? Sen nasılsın?
+C tesekkur|Ne güzel, tekrar sormaktan çekinme.
+C selamlama|Merhaba! Keyifli bir gün dilerim
+C nasilsin|Çok şükür, her şey yolunda Sen neler yapıyorsun?
+C selamlama|Selam! Bugün ne konuşalım Ne dersin?
+C selamlama|Hey! Sana nasıl yardımcı olabilirim
+C nasilsin|Ben iyiyim, keyifliyim.
+C nasilsin|Ben iyiyim, teşekkür ederim!
+C mutlu|Ne güzel! Anlat bakalım neler oldu
+C saka|Bilgisayar neden üşümüş? Kapısı açık kalmış.
+C tesekkur|Her zaman, buradayım {ad}!
+C nasilsin|Gayet iyiyim, her şey yolunda Sen neler yapıyorsun?
+C mutlu|Duyduğuma çok sevindim! Bu mutluluğun devam etsin.
+C onay_nasilsin|Güzel duydum! Gününün nasıl geçtiğini anlatır mısın.
+C belirsiz|Tam anlayamadım, başka türlü anlatır mısın.
+C selamlama|Selamlar! Sana nasıl yardımcı olabilirim Ne dersin?
+C onay_nasilsin|Güzel duydum! Gününün nasıl geçtiğini anlatır mısın?
+C tesekkur|Rica ederim, yine sor
+C nasilsin|Gayet iyiyim, sohbet etmek bana iyi geliyor. Senin günün nasıl geçiyor?
+C mutlu|Bu harika bir haber! Seni böyle görmek bana da iyi geldi.
+C uzgun|Moralin bozuk gibi. Istersen anlatabilirsin. Seni dinliyorum.
+C yetenek|Neler yapabileceğimi söyleyeyim: hesap yaparım.
+C stres|Yoğun bir dönemden geçiyor gibisin. Neler seni zorluyor?
+C vedalasma|Güle güle, sana iyi şanslar.
+C tesekkur|Asıl ben teşekkür ederim, her zaman buradayım.
+C selamlama|Hey! Ne yapıyorsun!
+C selamlama|Hey, neler konuşalım.
+C selamlama|Selamlar! Buradayım Nasılsın?
+C saka|Kodum hatasız değil ama bir hata ayıklamayı bitirmek için
+C yapay_zeka|Ben bir programım, bir sohbet sistemiyim.
+C tesekkur|Asıl ben teşekkür ederim, her zaman buradayım
+C onay|Anladım! Sana nasıl yardımcı olabilirim?
+C selamlama|Merhabalar! Nasılsın bugün!
+C yapay_zeka|Evet, ben bir yapay zeka asistanıyım.
+C selamlama|Merhaba, neler konuşalım.
+C nasilsin|Çok şükür, biraz meşgulüm ama iyiyim Sen neler yapıyorsun?
+C belirsiz|Ne demek istediğini anlamadım, örneklerle anlatabilir misin?
+C onay|Peki, hazırım?
+C isim|Adım {bot_ad}. İstersen başka bir isim de verebilirsin.
+C nasilsin|Ben de iyiyim, her şey düzenli gidiyor, sen nasılsın?
+C vedalasma|Hoşça kal, kendine iyi bak {ad}!
+C onay|Olur, ne istersen sorabilirsin.
+C onay|Anladım, devam edelim?
+C yetenek|Sohbet edebilirim, birkaç küçük şeyi hatırlayabilirim!
+C tesekkur|Ne güzel, işine yaradıysa ne güzel {ad}!
+C selamlama|Günaydın! Buradayım Sana bir şey sormak ister misin?
+C selamlama|Merhaba, ne haber.
+C onay|Harika! Ne konuşmak istersin.
+C selamlama|Merhaba! Bugün ne konuşalım Ne dersin?
+C tesekkur|Asıl ben teşekkür ederim, yardım etmek benim işim {ad}.
+C selamlama|Merhabalar! Keyifli bir gün dilerim
+C nasilsin|Çok iyiyim, bugün biraz yorgunum. Sen nasıl hissediyorsun?
+C nasilsin|Çok iyiyim, teşekkür ederim!
+C selamlama|Günaydın! Bugün nasıl gidiyor!
+C stres|Yoğun bir dönemden geçiyor gibisin. Neler seni zorluyor.
+C onay_nasilsin|Harika! Bugün nasıl gidiyor peki?
+C selamlama|Hey, bir şey mi lazım {ad}!
+C yapay_zeka|Ben bir yazılımım, insan değil
+C mutlu|Duyduğuma çok sevindim! Seni böyle görmek bana da iyi geldi!
+C vedalasma|Hoşça kal, iyi uykular!
+C anlamsiz|Bunu tam anlayamadım, başka türlü anlatır mısın?
+C vedalasma|Hoşça kal {ad}, yine beklerim.
+C vedalasma|Tamam, iyi günler dilerim.
+C selamlama|İyi akşamlar! Sana nasıl yardımcı olabilirim
+C selamlama|Merhabalar! Sohbet etmeye hazırım Nasılsın?
+C selamlama|Selamlar! Birlikte bir şeyler yapabiliriz {ad}.
+C selamlama|Hey! Neler anlatmak istersin!
+C selamlama|Günaydın, bugün nasılsın {ad}!
+C belirsiz|Tam anlayamadım, örneklerle anlatabilir misin?
+C vedalasma|Görüşmek üzere, iyi günler dilerim {ad}!
+C nasilsin|Gayet iyiyim, keyifliyim. Sen nasıl hissediyorsun?
+C uzgun|Bunları yaşamak zor olabilir. Yanındayım. Seni dinliyorum.
+C selamlama|Hoş geldin! Sohbet etmeye hazırım {ad}.
+C selamlama|Hey! Keyifli bir gün dilerim!
+C onay|Peki, devam edelim.
+C stres|Yorgunluk ve stres birlikte olunca zor olur. Bir mola ver.
+C selamlama|Selamlar! Ne yapıyorsun?
+C selamlama|Merhabalar! Seninle konuşmak güzel.
+C selamlama|İyi günler! Ne yapıyorsun.
+C nasilsin|Gayet iyiyim, keyifliyim.
+C isim|Ben {bot_ad}, sana yardımcı olmak için buradayım. İstersen adımı değiştirebilirsin.
+C yapay_zeka|Doğrusu, bir dil modeli üzerine kurulu bir sohbet botuyum.
+C selamlama|Hey! Keyifli bir gün dilerim.
+C nasilsin|Gayet iyiyim, keyifliyim. Senin günün nasıl geçiyor?
+C tesekkur|Bir şey değil, yardımcı olabildiğime sevindim.
+C nasilsin|Ben de keyifliyim, sen de iyi ol.
+C tesekkur|Rica ederim, yardım etmek benim işim {ad}.
+C stres|Stresli hissetmen çok doğal. Neler seni zorluyor?
+C mutlu|Seni böyle görmek güzel. Güzel bir gün geçiriyormuşsun.
+C isim|Benim adım {bot_ad}. Memnun oldum.
+C yetenek|Notlarını tutabilirim, hesap yapabilirim.
+C selamlama|Hoş geldin! Sana nasıl yardımcı olabilirim Sana bir şey sormak ister misin?
+C yapay_zeka|Evet, bir bilgisayar programıyım, senin sorularını yanıtlamak için buradayım.
+C selamlama|Merhaba! Birlikte bir şeyler yapabiliriz {ad}.
+C selamlama|Selam! Seni görmek güzel
+C stres|Stresli hissetmen çok doğal. Adım adım ilerleyelim.
+C selamlama|Hoş geldin! Sohbet etmeye hazırım Ne yapalım?
+C belirsiz|Bunu biraz daha açar mısın?
+C nasilsin|İyiyim, teşekkür ederim! Sen de iyi misin?
+C yapay_zeka|Evet, ben bir insan değilim, bir yazılım programıyım.
+C selamlama|Selam! Sorunu dinlemeye hazırım
+C yapay_zeka|Ben bir yazılımım, makine öğrenmesiyle çalışıyorum
+C nasilsin|Çok şükür, her şey yolunda Sen nasılsın?
+C yapay_zeka|Evet, ben bir yapay zeka asistanıyım!
+C selamlama|Selamün aleyküm! Bugün nasıl gidiyor
+C tesekkur|Rica ederim, bir şey daha olursa sor
+C uzgun|Zor bir gün geçirmişsin gibi. Istersen konuşabiliriz
+C mutlu|Ne güzel! Güzel bir gün geçiriyormuşsun
+C uzgun|Keşke daha iyi hissetmeni sağlayabilsem. Ne oldu?
+C nasilsin|Fena değilim, her şey yolunda. Senin günün nasıl geçiyor?
+C nasilsin|Bende iyi, her şey düzenli gidiyor.
+C nasilsin|Fena sayılmam, her şey yolunda!
+C nasilsin|Fena değilim, sağ ol! Sen de iyi misin?
+C nasilsin|Çok iyiyim, sağ ol! Sen de iyi misin?
+C nasilsin|Fena değilim, keyifliyim. Bugün neler yaptın?
+C onay_nasilsin|Sevindim! Gününün nasıl geçtiğini anlatır mısın.
+C stres|Yoğun bir dönemden geçiyor gibisin. Önce en acil işle başlayabilirsin?
+C yetenek|Notlarını tutabilirim, birkaç küçük şeyi hatırlayabilirim.
+C onay|Harika! Sana nasıl yardımcı olabilirim.
+C selamlama|Merhaba! Sana nasıl yardımcı olabilirim Nasılsın?
+C saka|Neden tavuk yolun karşısına geçmiş? Benim bir espri anlayışım var
+C yetenek|Sorularını yanıtlayabilir, öneriler sunabilir ve birkaç küçük şey hatırlayabilirim.
+C nasilsin|İyiyim, keyifliyim. Senin günün nasıl geçiyor?
+C selamlama|Hoş bulduk! Yanındayım, anlat.
+C selamlama|Merhabalar, sana bir şey sormak ister misin?
+C isim|Bana {bot_ad} diyebilirsin. Ne istersen sorabilirsin. Nasıl yardımcı olabilirim?
+C selamlama|Hey! Sohbet etmeye hazırım Ne dersin?
+C selamlama|İyi akşamlar! Neler yapmak istersin Nasılsın?
+C tesekkur|Asıl ben teşekkür ederim, tekrar sormaktan çekinme {ad}!
+C selamlama|Selam! Bugün ne konuşalım
+C selamlama|Selamlar! Bugün neler yapıyorsun?
+C nasilsin|Ben iyiyim, her şey yolunda. Senin günün nasıl geçiyor?
+C nasilsin|Ben iyiyim, her şey yolunda Sen nasılsın?
+C selamlama|Merhaba! Sana nasıl yardımcı olabilirim Ne yapalım?
+C selamlama|Selam! Neler anlatmak istersin!
+C saka|Bir programcı neden yalnız kalmamış? Çünkü her zaman bir bağımlılığı varmış.
+C selamlama|Selamün aleyküm! Ne yapıyorsun
+C stres|Kendini yorgun hissediyor olabilirsin. Bir kahve molası iyi gelebilir?
+C selamlama|Merhaba! Neler yapmak istersin
+C belirsiz|Bunu tam çözemedim, biraz daha açar mısın.
+C selamlama|Selam! Neler anlatmak istersin?
+C nasilsin|Fena sayılmam, her şey yolunda Sen neler yapıyorsun?
+C selamlama|Merhaba! Sohbet etmeye hazırım Ne dersin?
+C stres|Kendine biraz zaman tanımak için küçük adımlarla ilerleyebilirsin!
+C nasilsin|İyiyim sağ ol, bugün keyifliyim Sen nasılsın?
+C belirsiz|Bunu tam çözemedim, başka türlü anlatır mısın.
+C vedalasma|Kendine iyi bak, görüşmek dileğiyle.
+C isim|Benim adım {bot_ad}. Memnun oldum. Sen nasılsın?
+C tesekkur|Bir şey değil, yine sor
+C selamlama|Merhaba! Bugün ne konuşalım Nasılsın?
+C tesekkur|Asıl ben teşekkür ederim, buradayım!
+C nasilsin|Fena değilim, sağ ol! Bugün neler yaptın?
+C nasilsin|Ben iyiyim, sohbet etmek bana iyi geliyor. Senin günün nasıl geçiyor?
+C tesekkur|Ne güzel, işine yaradıysa ne güzel!
+C selamlama|Merhaba, bir şey mi lazım!
+C nasilsin|Ben iyiyim, keyifliyim. Bugün neler yaptın?
+C selamlama|Günaydın! Neler yapmak istersin Sana bir şey sormak ister misin?
+C yetenek|Neler yapabileceğimi söyleyeyim: not tutarım.
+C nasilsin|Çok şükür, her şey yolunda!
+C tesekkur|Ne demek, bir şey daha olursa sor {ad}.
+C selamlama|Selam! Buradayım {ad}.
+C oneri|Bir şey izlemek istersen hafif bir komedi iyi gelebilir.
+C vedalasma|Hoşça kal, yine bekleriz.
+C stres|Derin bir nefes almak küçük adımlarla ilerleyebilirsin!
+C selamlama|Hey! Neler yapmak istersin
+C yapay_zeka|Kısaca, insan değil, bir yazılımım!
+C selamlama|Selamlar! Sana nasıl yardımcı olabilirim {ad}.
+C nasilsin|İyiyim, teşekkür ederim! Sen nasılsın?
+C tesekkur|Ne güzel, buradayım {ad}!
+C yetenek|Hesap yapabilirim, saat söyleyebilirim.
+C selamlama|Merhaba, neler konuşalım?
+C selamlama|İyi akşamlar! Buradayım
+C tesekkur|Bir şey değil, yine sor!
+C selamlama|Günaydın! Güne nasıl başladın?
+C selamlama|Merhaba! Ne yapıyorsun
+C tesekkur|Ne güzel, işine yaradıysa ne güzel.
+C tesekkur|Ne demek, bir şey daha olursa sor.
+C anlamsiz|Mesajın tam anlaşılmadı, biraz açar mısın?
+C selamlama|Hey! Sohbet etmeye hazırım Nasılsın?
+C selamlama|Merhabalar! Seni görmek güzel {ad}.
+C vedalasma|Güle güle, yine bekleriz {ad}!
+C yapay_zeka|Ben bir dil modeli üzerine kurulu bir sohbet botuyum.
+C nasilsin|Gayet iyiyim, sağ ol! Sen nasılsın?
+C mutlu|Harika! Sevinçli olman beni de mutlu ediyor
+C tesekkur|Asıl ben teşekkür ederim, bir şey daha olursa sor.
+C yapay_zeka|Aslında, ben bir insan değilim, bir yazılım programıyım!
+C onay_nasilsin|Harika! Bugün nasıl geçiyor peki?
+C selamlama|Merhaba! Neler anlatmak istersin!
+C onay|Güzel, ne yapmak istersin?
+C vedalasma|Görüşmek üzere, kendine iyi bak {ad}!
+C onay|Harika! Ne konuşmak istersin?
+C mutlu|Bu harika bir haber! Sevinçli olman beni de mutlu ediyor
+C selamlama|Selamün aleyküm! Keyifli bir gün dilerim!
+C onay|Peki, hazırım.
+C selamlama|Selamlar! Birlikte bir şeyler yapabiliriz Nasılsın?
+C anlamsiz|Bu mesajı çözemedim, biraz daha açar mısın?
+C uzgun|Canın sıkkın görünüyor. Ne oldu? Seni dinliyorum.
+C belirsiz|Bunu tam çözemedim, biraz daha açar mısın?
+C tesekkur|Rica ederim, yardım etmek benim işim
+C onay|Peki! Bir şey sormak ister misin.
+C isim|Ben {bot_ad}. Sana nasıl hitap edeyim?
+C tesekkur|Ne demek, her zaman buradayım {ad}.
+C mutlu|Seni böyle görmek güzel. Bu mutluluğun devam etsin.
+C nasilsin|Gayet iyiyim, sağ ol! Bugün neler yaptın?
+C nasilsin|Ben de keyifliyim, seninle sohbet etmek güzel, sen nasılsın?
+C vedalasma|Hoşça kal, iyi geceler {ad}!
+C onay|Güzel, devam edelim!
+C nasilsin|İyiyim sağ ol, her şey yolunda Sen nasılsın?
+C selamlama|Hey, bugün nasılsın?
+C onay_nasilsin|Duymak güzel! Bugün nasıl geçiyor peki?
+C selamlama|Merhabalar! Neler yapmak istersin Sana bir şey sormak ister misin?
+C tesekkur|Memnuniyet duydum, teşekkür ederim.
+C selamlama|Selamlar! Yanındayım, anlat.
+C vedalasma|Tamam, kendine iyi bak.
+C nasilsin|İyiyim sağ ol, bugün keyifliyim Senin halin nasıl?
+C saka|Bir programcı neden yalnız kalmamış? Yolun öbür tarafında hata ayıklaması varmış?
+C saka|Kodum hatasız değil ama Yolun öbür tarafında hata ayıklaması varmış
+C selamlama|Selamlar, bugün nasılsın {ad}!
+C oneri|Bir dizi arıyorsan kısa ve iyi puanlı bir komedi deneyebilirsin!
+C nasilsin|İyiyim, sağ ol!
+C onay|Olur, başka bir şey sorabilirsin.
+C mutlu|Seni böyle görmek güzel. Anlat bakalım neler oldu.
+C tesekkur|Her zaman, işine yaradıysa ne güzel {ad}!
+C mutlu|Duyduğuma çok sevindim! Sevinçli olman beni de mutlu ediyor
+C yetenek|Sohbet edebilirim, hesap yapabilirim.
+C selamlama|Selamlar, ne haber!
+C nasilsin|Çok şükür, her şey yolunda.
+C isim|Adım {bot_ad}. Seninle sohbet etmek için buradayım. Sen nasılsın?
+C selamlama|Günaydın! Seni görmek güzel Nasılsın?
+C mutlu|Sevindim! Iyi hissetmek harika.
+C onay_nasilsin|Güzel duydum! Bugün nasıl gidiyor.
+C selamlama|Hey! Neler anlatmak istersin
+C mutlu|Seni böyle görmek güzel. Seni böyle görmek bana da iyi geldi!
+C nasilsin|Ben de iyiyim, her şey düzenli gidiyor!
+C uzgun|Yalnız hissetmen çok üzücü olabilir. Neler oldu, biraz anlatır mısın?
+C selamlama|Selamlar! Nasılsın bugün
+C selamlama|Selamün aleyküm! Bugün nasıl gidiyor!
+C vedalasma|Görüşürüz, sana iyi şanslar!
+C yetenek|Yapabildiklerim şunlar: not tutarım.
+C vedalasma|Kolay gelsin, iyi uykular!
+C selamlama|Günaydın! Seninle konuşmak güzel?
+C nasilsin|Gayet iyiyim, bugün keyifliyim!
+C selamlama|İyi akşamlar! Neler yapmak istersin
+C onay|Olur, ne yapmak istersin!
+C nasilsin|Gayet iyiyim, biraz meşgulüm ama iyiyim Senin halin nasıl?
+C selamlama|Selamlar, bir şey mi lazım?
+C nasilsin|Ben iyiyim, her şey yolunda. Sen de iyi misin?
+C selamlama|İyi akşamlar! Seni görmek güzel
+C selamlama|Merhaba! Bugün ne konuşalım {ad}.
+C selamlama|Hoş geldin! Birlikte bir şeyler yapabiliriz Ne dersin?
+C nasilsin|Ben iyiyim, teşekkür ederim! Sen de iyi misin?
+C saka|Bir programcı neden yalnız kalmamış? Çünkü her zaman bir bağımlılığı varmış?
+C selamlama|Merhaba! Yanındayım, anlat!
+C selamlama|Selamün aleyküm! Yanındayım, anlat!
+C selamlama|Hey! Sorunu dinlemeye hazırım Nasılsın?
+C mutlu|Harika! Seni böyle görmek bana da iyi geldi!
+C nasilsin|Çok iyiyim, sohbet etmek bana iyi geliyor. Bugün neler yaptın?
+C selamlama|Selam, neler konuşalım!
+C nasilsin|Ben iyiyim, keyifliyim. Senin günün nasıl geçiyor?
+C tesekkur|Her zaman, işine yaradıysa ne güzel.
+C nasilsin|Çok şükür, biraz meşgulüm ama iyiyim.
+C anlamsiz|Bu mesajı çözemedim, başka kelimelerle anlatır mısın?
+C nasilsin|Ben iyiyim, bugün keyifliyim!
+C uzgun|Moralin bozuk gibi. Bu da geçecek. Seni dinliyorum.
+C yapay_zeka|Ben bir yazılımım, insan değil.
+C vedalasma|Görüşmek üzere, iyi geceler.
+C selamlama|Merhaba! Yanındayım, anlat.
+C selamlama|Hey, hoş geldin.
+C onay|Tamam, başka bir şey sorabilirsin?
+C mutlu|Seni böyle görmek güzel. Sevinçli olman beni de mutlu ediyor!
+C vedalasma|Görüşmek üzere, yine bekleriz {ad}!
+C selamlama|Hoş bulduk! Seninle konuşmak güzel
+C onay|Olur, ne yapmak istersin?
+C nasilsin|Fena değilim, bugün biraz yorgunum. Sen de iyi misin?
+C vedalasma|Görüşmek üzere, kendine iyi bak!
+C selamlama|Merhaba! Sana nasıl yardımcı olabilirim
+C yetenek|Notlarını tutabilirim, bilgi sorularında yardımcı olabilirim!
+C stres|Bu yoğunluk yıpratıcı olabilir. En önemlisinden başlamayı dene.
+C selamlama|Selamün aleyküm! Nasılsın bugün
+C uzgun|Her şey üst üste gelmiş gibi. Bunu paylaşmak iyi gelebilir?
+C isim|Bana {bot_ad} diyebilirsin. İstersen adımı değiştirebilirsin.
+C mutlu|Sevinçli olman beni de mutlu ediyor!
+C selamlama|Selamlar! Bugün ne konuşalım Ne yapalım?
+C nasilsin|Fena değilim, bugün biraz yorgunum. Sen nasılsın?
+C selamlama|Merhaba, neler konuşalım!
+C belirsiz|Ne demek istediğini anlamadım, biraz daha açar mısın.
+C selamlama|Merhaba! Nasılsın bugün!
+C selamlama|Günaydın! Birlikte bir şeyler yapabiliriz Nasılsın?
+C isim|Ben {bot_ad}. Bir sohbet botuyum.
+C tesekkur|Ne demek, yine sor {ad}.
+C yapay_zeka|Aslında, ben bir insan değilim, bir yazılım programıyım.
+C selamlama|İyi günler! Bugün nasıl gidiyor.
+C yetenek|Sohbet edebilirim, hesap yapabilirim!
+C tesekkur|Sevindim, yine sor.
+C nasilsin|Bugün biraz yoğunum ama iyiyim. Sen nasılsın?
+C oneri|Bir kitap arıyorsan sevdiğin türden birkaç klasikle başlayabilirsin!
+C uzgun|Bunu duyduğuma üzüldüm. Istersen konuşabiliriz.
+C nasilsin|İyiyim, sohbet etmek bana iyi geliyor. Sen nasıl hissediyorsun?
+C selamlama|Hey! Nasılsın bugün.
+C nasilsin|Ben de keyifliyim, seninle sohbet etmek güzel!
+C selamlama|İyi akşamlar! Birlikte bir şeyler yapabiliriz Hadi başlayalım.
+C vedalasma|Güle güle, iyi günler dilerim.
+C vedalasma|Görüşmek üzere, iyi geceler {ad}!
+C onay_nasilsin|Bu iyi bir haber! Neler yaptın bugün?
+C selamlama|Hoş bulduk! Ne yapıyorsun!
+C yetenek|Sana şöyle yardımcı olabilirim: sohbet ederim.
+C yetenek|Hesap yapabilirim, bilgi sorularında yardımcı olabilirim!
+C selamlama|Günaydın, ne haber {ad}!
+C yetenek|Sohbet edebilirim, bilgi sorularında yardımcı olabilirim.
+C onay|Anladım, devam edelim!
+C selamlama|Hey! Seninle konuşmak güzel!
+C tesekkur|Sevindim, yine sor {ad}.
+C mutlu|Mutlu olmana sevindim, bu güzel anı paylaş.
+C nasilsin|Fena değilim, keyifliyim.
+C oneri|Bir kitap arıyorsan sevdiğin türden birkaç klasikle başlayabilirsin.
+C selamlama|Hey! Bugün ne konuşalım {ad}.
+C selamlama|Hey! Buradayım Ne dersin?
+C anlamsiz|Ne yazmak istediğini anlayamadım, biraz daha açar mısın.
+C yetenek|Yapabildiklerim şunlar: hesap yaparım!
+C nasilsin|Ben iyiyim, teşekkür ederim! Bugün neler yaptın?
+C selamlama|Hoş geldin! Seni görmek güzel {ad}.
+C selamlama|Selamlar! Buradayım Ne dersin?
+C yapay_zeka|Doğrusu, ben bir insan değilim, bir yazılım programıyım.
+C stres|Bu aralar çok baskı altındasın gibi. Neler seni zorluyor.
+C stres|Bu aralar çok baskı altındasın gibi. Neler seni zorluyor?
+C onay_nasilsin|Sevindim! Bugün seni meşgul eden bir şey var mı?
+C selamlama|Merhabalar! Nasılsın bugün.
+C vedalasma|Görüşürüz, iyi günler!
+C uzgun|Üzüldüğünü duyunca ben de üzüldüm. Ne oldu?
+C selamlama|Merhabalar! Sohbet etmeye hazırım Hadi başlayalım.
+C onay|Güzel! Sana nasıl yardımcı olabilirim.
+C yetenek|Notlarını tutabilirim, bilgi sorularında yardımcı olabilirim.
+C selamlama|İyi günler! Nasılsın bugün.
+C uzgun|Her şey üst üste gelmiş gibi. Bu duygu geçici olabilir?
+C selamlama|Selamlar! Sohbet etmeye hazırım
+C nasilsin|Bende iyi, her şey düzenli gidiyor, sen nasılsın?
+C selamlama|Günaydın, neler oluyor?
+C onay|Olur, hazırım!
+C selamlama|Hoş geldin! Sana nasıl yardımcı olabilirim Nasılsın?
+C uzgun|Bu zor bir dönemmiş. Biraz konuşmak ister misin?
+C isim|Ben {bot_ad}. Seninle sohbet etmek için buradayım. Sen nasılsın?
+C isim|Bana ai da diyebilirsin. Sana nasıl hitap edeyim?
+C yetenek|Sohbet edebilirim, öneriler sunabilirim!
+C yetenek|Neler yapabileceğimi söyleyeyim: saat ve tarih söylerim!
+C uzgun|Bunu duyduğuma üzüldüm. Ne oldu, anlatmak ister misin
+C nasilsin|Fena sayılmam, her şey yolunda Senin halin nasıl?
+C selamlama|Hey! Ne yapıyorsun.
+C tesekkur|Asıl ben teşekkür ederim, yardımcı olabildiğime sevindim {ad}.
+C selamlama|Hey! Sorunu dinlemeye hazırım Ne yapalım?
+C oneri|Bir dizi arıyorsan belgesel izlemeyi deneyebilirsin!
+C onay|Anladım, devam edelim.
+C mutlu|Ne güzel! Seni böyle görmek bana da iyi geldi!
+C oneri|Bir dizi arıyorsan sevdiğin türden birkaç klasikle başlayabilirsin.
+C isim|Bana {bot_ad} diyebilirsin. Sana nasıl hitap edeyim?
+C stres|Stresli hissetmen çok doğal. Her şeyi aynı anda çözmeye çalışma
+C nasilsin|Gayet iyiyim, her şey yolunda. Bugün neler yaptın?
+C nasilsin|Ben de keyifliyim, sen de iyi ol!
+C selamlama|Hey! Ne var ne yok.
+C selamlama|Merhabalar! Ne var ne yok!
+C selamlama|Selam! Ne var ne yok.
+C uzgun|Yalnız hissetmen çok üzücü olabilir. Bunu paylaşmak iyi gelebilir?
+C selamlama|Merhaba! Bugün ne konuşalım Hadi başlayalım.
+C tesekkur|Ne demek, yardım etmek benim işim!
+C yetenek|Yapabildiklerim şunlar: saat ve tarih söylerim!
+C mutlu|Bu harika bir haber! Sevinçli olman beni de mutlu ediyor!
+C selamlama|Hoş geldin! Sorunu dinlemeye hazırım Hadi başlayalım.
+C selamlama|Hoş geldin! Hadi bir şeyler konuşalım.
+C selamlama|Selam! Buradayım Nasılsın?
+C vedalasma|Tamam, yine bekleriz!
+C stres|Bu aralar çok baskı altındasın gibi. Her şeyi aynı anda çözmeye çalışma.
+C tesekkur|Bir şey değil, yine sor.
+C selamlama|Hey! Seninle konuşmak güzel.
+C selamlama|Hey, ne haber {ad}!
+C selamlama|Selamlar! Buradayım Ne yapalım?
+C mutlu|Ne güzel! Anlat bakalım neler oldu.
+C tesekkur|Asıl ben teşekkür ederim, bir şey daha olursa sor!
+C onay_nasilsin|İyi olman beni de mutlu etti. Bu gün neler yaptın?
+C selamlama|Merhabalar! Neler anlatmak istersin
+C tesekkur|Asıl ben teşekkür ederim, yine sor
+C anlamsiz|Mesajın tam anlaşılmadı, biraz açar mısın.
+C selamlama|İyi akşamlar! Sana nasıl yardımcı olabilirim Hadi başlayalım.
+C selamlama|Merhaba! Neler yapmak istersin Ne yapalım?
+C isim|Benim adım {bot_ad}. Sana nasıl hitap edeyim?
+C onay|Peki! Devam edelim.
+C selamlama|Hoş geldin! Bugün ne konuşalım Ne yapalım?
+C uzgun|Moralin bozuk gibi, istersen anlatabilirsin.
+C nasilsin|Gayet iyiyim, keyifliyim. Bugün neler yaptın?
+C saka|Neden tavuk yolun karşısına geçmiş? Benim bir espri anlayışım var?
+C nasilsin|Gayet iyiyim, sohbet etmek bana iyi geliyor. Sen nasıl hissediyorsun?
+C selamlama|Merhabalar! Sohbet etmeye hazırım
+C stres|Bu aralar çok baskı altındasın gibi. Önce en acil işle başlayabilirsin?
+C selamlama|İyi akşamlar! Ne var ne yok?
+C selamlama|Hey, bir şey mi lazım.
+C selamlama|Merhabalar! Sana nasıl yardımcı olabilirim Nasılsın?
+C selamlama|Selam! Sana nasıl yardımcı olabilirim Ne yapalım?
+C belirsiz|Bunu tam çözemedim, başka türlü anlatır mısın?
+C onay|Tamam! Bir şey sormak ister misin?
+C nasilsin|Çok iyiyim, keyifliyim. Sen de iyi misin?
+C belirsiz|Bu ifadeyi çözemedim, ne demek istediğini yazar mısın.
+C nasilsin|İyiyim sağ ol, biraz meşgulüm ama iyiyim!
+C yetenek|Hesap yapabilirim, hesap yapabilirim!
+C saka|Yapay zekâ neden kitap okumuş? Biraz daha akıllanmak için.
+C tesekkur|Sevindim, yardım etmek benim işim {ad}.
+C mutlu|Harika! Güzel bir gün geçiriyormuşsun!
+C vedalasma|Sonra görüşürüz, kendine iyi bak.
+C selamlama|Selamlar! Yanındayım, anlat!
+C selamlama|Merhaba! Ne var ne yok.
+C selamlama|Hey! Sana nasıl yardımcı olabilirim Ne yapalım?
+C yetenek|Hesap yapabilir, saat ve tarih söyleyebilir, not tutabilir ve öneriler verebilirim.
+C onay|Peki, ne yapmak istersin!
+C oneri|Bu akşam sakin bir şey istiyorsan belgesel izlemeyi deneyebilirsin!
+C saka|Neden tavuk yolun karşısına geçmiş? Yolun öbür tarafında hata ayıklaması varmış.
+C tesekkur|Her zaman, tekrar sormaktan çekinme {ad}!
+C nasilsin|Ben iyiyim, seninle konuşunca daha iyi oluyor!
+C isim|Bana ai da diyebilirsin. Bir sohbet botuyum.
+C nasilsin|Çok iyiyim, keyifliyim. Sen nasılsın?
+C isim|Ben {bot_ad}. Memnun oldum.
+C oneri|Bu akşam sakin bir şey istiyorsan sevdiğin türden birkaç klasikle başlayabilirsin.
+C mutlu|Duyduğuma çok sevindim! Anlat bakalım neler oldu.
+C onay_nasilsin|Sevindim! Bugün nasıl gidiyor.
+C mutlu|Duyduğuma çok sevindim! Anlat bakalım neler oldu!
+C selamlama|Günaydın! Seni görmek güzel Ne dersin?
+C onay|Tamam, ne yapmak istersin!
+C selamlama|Selamlar! Bugün ne konuşalım {ad}.
+C oneri|Bir şey izlemek istersen kısa bir belgesel düşünebilirsin.
+C selamlama|Merhabalar! Sana nasıl yardımcı olabilirim {ad}.
+C selamlama|İyi akşamlar! Buradayım Nasılsın?
+C tesekkur|Bir şey değil, bir şey daha olursa sor.
+C selamlama|Selam! Neler anlatmak istersin
+C selamlama|Hey! Seninle konuşmak güzel
+C onay_nasilsin|Sevindim! Bugün nasıl gidiyor?
+C selamlama|Merhaba! Seni görmek güzel Sana bir şey sormak ister misin?
+C isim|Bana {bot_ad} diyebilirsin. Memnun oldum. Sen nasılsın?
+C vedalasma|Güle güle, kendine dikkat et {ad}!
+C selamlama|Selam! Birlikte bir şeyler yapabiliriz Nasılsın?
+C mutlu|Bu harika bir haber! Seni böyle görmek bana da iyi geldi!
+C belirsiz|Tam anlayamadım, başka türlü anlatır mısın?
+C uzgun|Zor bir gün geçirmişsin gibi. Yanındayım, anlatabilirsin
+C selamlama|Selam, orada olduğunu görmek güzel.
+C nasilsin|Fena değilim, sen nasıl hissediyorsun?
+C yapay_zeka|Kısaca, bir bilgisayar programıyım.
+C onay|Tamam, hazırım!
+C mutlu|Bu harika bir haber! Bu mutluluğun devam etsin
+C nasilsin|İyiyim, her şey yolunda. Sen de iyi misin?
+C tesekkur|Rica ederim, yardım etmek benim işim!
+C nasilsin|Ben de keyifliyim, her şey düzenli gidiyor.
+C tesekkur|Asıl ben teşekkür ederim, tekrar sormaktan çekinme!
+C saka|Bir programcı neden yalnız kalmamış? Benim bir espri anlayışım var?
+C isim|Ben {bot_ad}. Memnun oldum. Sen nasılsın?
+C selamlama|Selamlar! Sana nasıl yardımcı olabilirim Nasılsın?
+C oneri|Bir şey izlemek istersen sevdiğin türden bir kitap seç.
+C onay_nasilsin|Sevindim! Bugün seni meşgul eden bir şey var mı.
+C nasilsin|İyiyim, sağ ol! Sen nasıl hissediyorsun?
+C tesekkur|Sevindim, bir şey daha olursa sor!
+C isim|Ben {bot_ad}, sana yardımcı olmak için buradayım. Ne yapmak istersin? Nasıl yardımcı olabilirim?
+C tesekkur|Rica ederim, bu konuda daha fazla yardımcı olabilirim.
+C vedalasma|İyi uykular, yarın yeniden konuşalım.
+C tesekkur|Ne demek, yardım etmek benim işim {ad}.
+C selamlama|Selamlar, neler oluyor.
+C tesekkur|Çok sevindim, yardımcı olabildiysem ne mutlu {ad}!
+C selamlama|İyi akşamlar! Buradayım Hadi başlayalım.
+C yapay_zeka|Konuşmalarımı bir makine öğrenmesi modeliyle yanıtlıyorum.
+C selamlama|Selamlar! Ne var ne yok?
+C stres|Bu aralar çok baskı altındasın gibi. Kısa bir mola vermeyi dene
+C stres|Kendini yorgun hissediyor olabilirsin. Bir kahve molası iyi gelebilir.
+C yapay_zeka|Aslında, konuşmalarımı bir makine öğrenmesi modeliyle yanıtlıyorum.
+C yetenek|Sana şöyle yardımcı olabilirim: not tutarım!
+C isim|Bana {bot_ad} diyebilirsin. İstersen bana başka bir isim verebilirsin. Sen nasılsın?
+C saka|Kodum hatasız değil ama çünkü her zaman bir bağımlılığı varmış.
+C vedalasma|Güle güle, yarın yine konuşuruz!
+C onay|Peki! Ne konuşmak istersin.
+C tesekkur|Asıl ben teşekkür ederim, yine sor!
+C nasilsin|İyiyim, teşekkür ederim! Bugün neler yaptın?
+C selamlama|Günaydın! Buradayım Nasılsın?
+C mutlu|Harika! Güzel bir gün geçiriyormuşsun.
+C nasilsin|Gayet iyiyim, keyifliyim. Sen de iyi misin?
+C selamlama|Hey! Neler anlatmak istersin.
+C nasilsin|İyiyim sağ ol, biraz meşgulüm ama iyiyim Sen nasılsın?
+C nasilsin|Gayet iyiyim, teşekkür ederim! Sen de iyi misin?
+C nasilsin|Ben iyiyim, biraz meşgulüm ama iyiyim Senin halin nasıl?
+C selamlama|Selam! Keyifli bir gün dilerim!
+C selamlama|İyi akşamlar! Sohbet etmeye hazırım Hadi başlayalım.
+C selamlama|Hey! Seni görmek güzel {ad}.
+C mutlu|Harika! Sevinçli olman beni de mutlu ediyor.
+C oneri|Bugün keyifli bir şey denemek istersen hafif bir komedi iyi gelebilir!
+C vedalasma|Hoşça kal, iyi geceler.
+C selamlama|Merhabalar! Buradayım Nasılsın?
+C selamlama|Selamün aleyküm! Yanındayım, anlat?
+C mutlu|Duyduğuma çok sevindim! Sevinçli olman beni de mutlu ediyor!
+C belirsiz|Biraz belirsiz kaldı, örneklerle anlatabilir misin.
+C selamlama|Selam, bugün nasılsın?
+C nasilsin|Çok iyiyim, teşekkür ederim! Sen nasıl hissediyorsun?
+C anlamsiz|Bu mesajı çözemedim, başka kelimelerle anlatır mısın.
+C onay|Peki, devam edelim?
+C vedalasma|Güle güle, kendine dikkat et.
+C stres|Nefes almak için küçük adımlarla ilerleyebilirsin.
+C uzgun|Her şey üst üste gelmiş gibi. Yanında olmak isterim?
+C tesekkur|Çok sevindim, yardımcı olabildiysem ne mutlu!
+C selamlama|Hoş geldin! Sorunu dinlemeye hazırım Sana bir şey sormak ister misin?
+C isim|Bana ai da diyebilirsin. Bir sohbet botuyum. Sen nasılsın?
+C vedalasma|Tamam, kendine iyi bak!
+C selamlama|Günaydın! Nasılsın bugün.
+C stres|Nefes almak için bir bardak su içip dinlenebilirsin!
+C selamlama|İyi akşamlar! Seni görmek güzel Nasılsın?
+C stres|Derin bir nefes al ve en küçük adımla başlayalım.
+C vedalasma|Kendine iyi bak, sana iyi şanslar!
+C onay|Güzel! Devam edelim.
+C onay_nasilsin|Güzel duydum! Bugün neler yaptın!
+C onay|Olur, ne yapmak istersin.
+C uzgun|Zor bir gün geçirmişsin gibi. Yanındayım, anlatabilirsin.
+C onay_nasilsin|Sevindim! Gününün nasıl geçtiğini anlatır mısın?
+C selamlama|Selam! Seni görmek güzel Hadi başlayalım.
+C oneri|Okumak istersen sevdiğin türden bir kitap seç!
+C selamlama|İyi günler! Nasılsın bugün!
+C vedalasma|Kolay gelsin, yarın yine konuşuruz.
+C anlamsiz|Yazım biraz karışık görünüyor, biraz daha açar mısın.
+C selamlama|Günaydın! Birlikte bir şeyler yapabiliriz Hadi başlayalım.
+C uzgun|Bunları yaşamak zor olabilir. Bu da geçecek. Seni dinliyorum.
+C stres|Derin bir nefes almak işleri listeye yazmak yardımcı olabilir.
+C selamlama|Günaydın, neler konuşalım!
+C oneri|Bu akşam sakin bir şey istiyorsan kısa ve iyi puanlı bir komedi deneyebilirsin!
+C vedalasma|Görüşmek üzere, kendine dikkat et!
+C onay_nasilsin|Sevindim! Bugün seni meşgul eden bir şey var mı?
+C mutlu|Ne güzel! Seni böyle görmek bana da iyi geldi.
+C vedalasma|Hoşça kal, iyi günler dilerim.
+C onay|Güzel! Ne konuşmak istersin.
+C nasilsin|Fena sayılmam, seninle konuşunca daha iyi oluyor Sen nasılsın?
+C uzgun|Moralin bozuk gibi. Bu da geçecek.
+C uzgun|Üzüldüğünü duyunca ben de üzüldüm. Bu da geçecek. Seni dinliyorum.
+C selamlama|Günaydın! Neler yapmak istersin {ad}.
+C selamlama|Hey, neler konuşalım?
+C saka|Komik bir şey anlatayım: Programcı neden denize girmemiş? Akıntıya bağımlıymış.
+C oneri|Bir şey izlemek istersen sevdiğin türden bir kitap seç!
+C mutlu|Sevindim! Bu güzel anı paylaşmak istersen dinlerim!
+C selamlama|Selam, neler oluyor {ad}!
+C selamlama|Merhaba, bir şey mi lazım.
+C onay|Anladım, devam edelim.
+C selamlama|Hey! Birlikte bir şeyler yapabiliriz {ad}.
+C tesekkur|Asıl ben teşekkür ederim, sohbet için sağ ol.
+C belirsiz|Bunu tam anladığımdan emin değilim, ne demek istediğini yazar mısın?
+C nasilsin|İyiyim sağ ol, her şey yolunda Sen neler yapıyorsun?
+C selamlama|Merhaba, ne haber {ad}!
+C stres|Bu aralar çok baskı altındasın gibi. Önce en acil işle başlayabilirsin
+C mutlu|Ne güzel! Bu mutluluğun devam etsin.
+C stres|Stresli hissetmen çok doğal. Her şeyi aynı anda çözmeye çalışma?
+C onay|Güzel! Devam edelim?
+C oneri|Kısa bir hikâye kitabı okumak bu aralar iyi gelebilir.
+C selamlama|İyi günler! Bugün nasıl gidiyor!
+C selamlama|Merhaba! Nasılsın bugün
+C tesekkur|Her zaman, işine yaradıysa ne güzel!
+C yetenek|Sorularını yanıtlayabilirim, saat söyleyebilirim!
+C uzgun|Canın sıkkın görünüyor. Biraz konuşmak ister misin?
+C onay|Anladım, hazırım?
+C selamlama|Merhabalar! Yanındayım, anlat!
+C vedalasma|Kolay gelsin, sana iyi şanslar!
+C stres|Stresli hissetmen çok doğal. Adım adım ilerleyelim?
+C nasilsin|Gayet iyiyim, her şey yolunda. Senin günün nasıl geçiyor?
+C selamlama|Hey! Ne yapıyorsun
+C belirsiz|Biraz karıştı, daha açık anlatır mısın?
+C selamlama|Selam, neler oluyor.
+C belirsiz|Tam anlayamadım, başka türlü anlatır mısın?
+C belirsiz|Biraz karıştı, daha açık anlatır mısın.
+C stres|Kendini yorgun hissediyor olabilirsin. En önemlisinden başlamayı dene.
+C tesekkur|Asıl ben teşekkür ederim, yine sor {ad}.
+C selamlama|Hey, neler oluyor.
+C yapay_zeka|Evet, bir dil modeli üzerine kurulu bir sohbet botuyum!
+C selamlama|Hoş bulduk! Bugün nasıl gidiyor.
+C selamlama|İyi günler! Ne var ne yok.
+C vedalasma|Sonra görüşürüz, kendine dikkat et {ad}!
+C oneri|Okumak istersen sevdiğin türden bir kitap seç.
+C nasilsin|Gayet iyiyim, sen nasılsın?
+C tesekkur|Ne demek, her zaman buradayım!
+C oneri|Yeni bir müzik denemek istersen türünü söyle, birkaç öneri vereyim.
+C selamlama|Selam! Buradayım
+C mutlu|Ne güzel! Sevinçli olman beni de mutlu ediyor
+C nasilsin|Gayet iyiyim, bugün biraz yorgunum. Sen nasılsın?
+C isim|Bana {bot_ad} diyebilirsin. Ne yapmak istersin?
+C saka|Bir espri yapayım: Programcı neden denize girmemiş? Akıntıya bağımlıymış.
+C uzgun|Yalnız hissetmen çok üzücü. Yanında birinin olması iyi gelebilir.
+C onay|Güzel! Bir şey sormak ister misin.
+C selamlama|Merhaba! Bugün ne konuşalım Sana bir şey sormak ister misin?
+C selamlama|Merhaba! Ne var ne yok
+C isim|Benim adım {bot_ad}. Sana nasıl hitap edeyim?
+C vedalasma|Tamam, iyi geceler.
+C isim|Bana {bot_ad} diye seslenebilirsin.
+C oneri|Bir film izlemek istersen kısa ve iyi puanlı bir komedi deneyebilirsin!
+C yapay_zeka|Ben bir insan değilim, bir yazılım programıyım.
+C isim|Bana istediğin ismi verebilirsin, sen karar ver.
+C nasilsin|Fena sayılmam, biraz meşgulüm ama iyiyim!
+C nasilsin|Bende iyi, sen de iyi ol!
+C uzgun|Canın sıkkın görünüyor. Bu da geçecek.
+C uzgun|Kendini kötü hissetmen anlaşılır. Yanında olmak isterim?
+C nasilsin|Çok şükür, seninle konuşunca daha iyi oluyor Sen neler yapıyorsun?
+C tesekkur|Her zaman, yardımcı olabildiysem ne mutlu!
+C anlamsiz|Bunu tam anlayamadım, tekrar yazar mısın?
+C onay|Peki! Sana nasıl yardımcı olabilirim.
+C vedalasma|Hoşça kal, iyi geceler!
+C selamlama|Günaydın! Birlikte bir şeyler yapabiliriz Sana bir şey sormak ister misin?
+C selamlama|Merhabalar! Buradayım Sana bir şey sormak ister misin?
+C selamlama|Hoş bulduk! Yanındayım, anlat?
+C tesekkur|Rica ederim, yardımcı olabildiğime sevindim {ad}.
+C yetenek|Yapabildiklerim şunlar: öneri veririm!
+C tesekkur|Ne güzel, yardımcı olabildiysem ne mutlu!
+C selamlama|Merhabalar! Keyifli bir gün dilerim!
+C oneri|Bu akşam sakin bir şey istiyorsan sevdiğin türden birkaç klasikle başlayabilirsin!
+C hava|Hava durumuna şu an erişemiyorum, bir hava servisine bakman daha doğru olur.
+C hava|Güncel hava bilgisine sahip değilim, ama istersen başka bir konuda yardımcı olabilirim.
+C belirsiz|Tam anlayamadım, başka türlü anlatır mısın?
+C belirsiz|Bunu biraz daha açar mısın?
+C anlamsiz|Bunu tam anlayamadım, başka türlü anlatır mısın?
+N selamlama|merhaba
+N selamlama|selam
+N selamlama|selamlar
+N selamlama|hey
+N selamlama|günaydın
+N selamlama|iyi akşamlar
+N selamlama|selam dostum
+N selamlama|merhabalar
+N selamlama|heyy
+N selamlama|selamün aleyküm
+N selamlama|iyi günler
+N nasilsin|nasılsın
+N nasilsin|naber
+N nasilsin|nasılsın bugün
+N nasilsin|iyi misin
+N nasilsin|keyifler nasıl
+N nasilsin|ne haber
+N nasilsin|nasıl gidiyor
+N nasilsin|sen nasılsın
+N nasilsin|nasılsın kanka
+N nasilsin|nasıl hissediyorsun
+N nasilsin|iyi misin bakalım
+N nasilsin|nasıl gidiyor hayat
+N isim|adın ne
+N isim|ismin ne
+N isim|sen kimsin
+N isim|sana ne diyeyim
+N isim|adın nedir
+N isim|kimsin sen
+N isim|ne ismin var
+N isim|isminiz nedir
+N isim|sana nasıl hitap edeyim
+N isim|ismini söyler misin
+N isim|adını öğrenebilir miyim
+N ad_degistir|adın Nova olsun
+N ad_degistir|ismini Lira yap
+N ad_degistir|sana Kaya diyeceğim
+N ad_degistir|bundan sonra adın Zeno olsun
+N ad_degistir|adını Ege yapalım
+N ad_degistir|senin yeni adın Pera
+N ad_degistir|sen artık Luna ol
+N ad_degistir|ismin Mira olsun
+N ad_degistir|sana Ares diyelim
+N ad_degistir|adını Doruk koy
+N kullanici_ad_kaydet|benim adım Ali
+N kullanici_ad_kaydet|adım Ayşe
+N kullanici_ad_kaydet|ismim Mehmet
+N kullanici_ad_kaydet|bana Zeynep diye hitap et
+N kullanici_ad_kaydet|beni Can diye çağır
+N kullanici_ad_kaydet|benim ismim Deniz
+N kullanici_ad_kaydet|bana Elif de
+N kullanici_ad_kaydet|ben Burak
+N kullanici_ad_kaydet|adım Selin, unutma
+N kullanici_ad_kaydet|bana Kaan diyebilirsin
+N kullanici_ad_sor|benim adım ne
+N kullanici_ad_sor|adım ne
+N kullanici_ad_sor|adımı biliyor musun
+N kullanici_ad_sor|ismimi hatırlıyor musun
+N kullanici_ad_sor|beni nasıl çağırıyorsun
+N kullanici_ad_sor|benim adım neydi
+N kullanici_ad_sor|adımı unuttun mu
+N kullanici_ad_sor|ismimi biliyor musun
+N kullanici_ad_sor|beni ne diye çağırıyordun
+N tesekkur|teşekkürler
+N tesekkur|sağol
+N tesekkur|çok teşekkür ederim
+N tesekkur|eyvallah
+N tesekkur|sağ ol
+N tesekkur|minnettarım
+N tesekkur|tşk
+N tesekkur|harika, teşekkürler
+N tesekkur|yardımın için sağol
+N tesekkur|eline sağlık
+N vedalasma|görüşürüz
+N vedalasma|hoşça kal
+N vedalasma|güle güle
+N vedalasma|iyi geceler
+N vedalasma|bay bay
+N vedalasma|sonra konuşuruz
+N vedalasma|bye
+N vedalasma|yarın görüşürüz
+N vedalasma|kendine iyi bak
+N vedalasma|hadi görüşürüz
+N uzgun|çok üzgünüm
+N uzgun|moralim bozuk
+N uzgun|canım sıkkın
+N uzgun|kendimi kötü hissediyorum
+N uzgun|bugün çok kötüyüm
+N uzgun|ağlamak istiyorum
+N uzgun|yalnız hissediyorum
+N uzgun|çok mutsuzum
+N uzgun|hiç iyi değilim
+N uzgun|kalbim kırık
+N uzgun|içim burkuldu
+N mutlu|çok mutluyum
+N mutlu|bugün harika bir gün
+N mutlu|çok sevinçliyim
+N mutlu|süper hissediyorum
+N mutlu|keyfim çok yerinde
+N mutlu|çok iyi bir haber aldım
+N mutlu|kendimi çok iyi hissediyorum
+N mutlu|çok neşeliyim
+N mutlu|harikayım
+N stres|çok stresliyim
+N stres|işler bana çok fazla geliyor
+N stres|kaygılıyım
+N stres|sınav stresi yaşıyorum
+N stres|bunaldım
+N stres|yoğunluktan kafam patlıyor
+N stres|endişeliyim
+N stres|gerginim
+N stres|çok yorgunum ve bunalmış hissediyorum
+N stres|baskı altındayım
+N stres|tükendim
+N onay|tamam
+N onay|evet
+N onay|olur
+N onay|peki
+N onay|anladım
+N onay|tabii
+N onay|aynen
+N onay|iyi
+N onay|hı hı
+N onay|tamamdır
+N onay|he
+N belirsiz|ne alaka
+N belirsiz|ne demek
+N belirsiz|anlamadım
+N belirsiz|bu ne
+N belirsiz|ne diyorsun
+N belirsiz|neyi kastediyorsun
+N belirsiz|yani?
+N belirsiz|hı?
+N belirsiz|nasıl yani
+N belirsiz|ne saçmalıyorsun
+N belirsiz|alakası yok
+N belirsiz|yani ne demek istiyorsun
+N anlamsiz|asdkjh qwe
+N anlamsiz|xkcd yqzp
+N anlamsiz|bzzzt gıdır mıdır
+N anlamsiz|lorem ipsum dolor
+N anlamsiz|qwerty uiop
+N anlamsiz|jkl ölç
+N anlamsiz|mor tavşan dolaşıyor pençe
+N anlamsiz|çlkş ğüi öpş
+N anlamsiz|zzzz kkkk
+N anlamsiz|tıkır tıkır pırt
+N yapay_zeka|sen bir yapay zeka mısın
+N yapay_zeka|robot musun
+N yapay_zeka|sen bir insan mısın
+N yapay_zeka|nasıl çalışıyorsun
+N yapay_zeka|sen nesin
+N yapay_zeka|bir program mısın sen
+N yapay_zeka|seni kim yaptı
+N yapay_zeka|sen gerçek misin
+N yapay_zeka|kendini anlat
+N yapay_zeka|sen bir bot musun
+N yapay_zeka|hangi teknolojiyle çalışıyorsun
+N yetenek|neler yapabilirsin
+N yetenek|ne yapabilirsin
+N yetenek|yeteneklerin neler
+N yetenek|neye yararsın
+N yetenek|ne işe yararsın
+N yetenek|neler yapabiliyorsun
+N yetenek|hangi konularda yardımcı olabilirsin
+N yetenek|neler biliyorsun
+N yetenek|bana nasıl yardımcı olabilirsin
+N saka|bana bir şaka anlat
+N saka|beni güldür
+N saka|espri yap
+N saka|komik bir şey söyle
+N saka|fıkra anlat
+N saka|güldür beni
+N saka|bir espri yapar mısın
+N saka|şaka yap bakalım
+N saka|gülmek istiyorum
+N saka|bana komik bir fıkra söyle
+N oneri|bana bir film öner
+N oneri|kitap önerir misin
+N oneri|ne izlesem
+N oneri|ne dinlesem
+N oneri|bir dizi öner
+N oneri|bana iyi bir kitap tavsiye et
+N oneri|hangi filmi izlemeliyim
+N oneri|ne okusam
+N oneri|bir müzik öner
+N hesap|5 çarpı 7 kaç
+N hesap|12 artı 30 eder mi
+N hesap|100 bölü 4 kaç eder
+N hesap|8 eksi 3 nedir
+N hesap|3 + 4 kaç
+N hesap|15 * 3
+N hesap|20/5 kaç
+N hesap|hesapla 10 bölü 2
+N hesap|45 bölü 9 kaçtır
+N hesap|9 - 4 kaç
+N saat|saat kaç
+N saat|şu an saat kaç
+N saat|saati söyler misin
+N saat|bugün ne tarih
+N saat|tarih ne
+N saat|saat kaçta
+N saat|hangi gündeyiz bugün
+N saat|bugünün tarihi nedir
+N saat|saat kaç oldu şimdi
+N saat|bugün günlerden ne
+N not_kaydet|not al: süt al
+N not_kaydet|bunu hatırla: fatura öde
+N not_kaydet|şunu kaydet: toplantı üçte
+N not_kaydet|not et: çamaşır
+N not_kaydet|hatırla: kitap iade
+N not_kaydet|bunu not al yarın doktor
+N not_kaydet|şunu not et
+N not_kaydet|kaydet: anahtarı unutma
+N not_goster|notlarımı göster
+N not_goster|kayıtlı notlar neler
+N not_goster|notlarımı listele
+N not_goster|neler not almıştım
+N not_goster|not defterimi göster
+N not_goster|notlarım neydi
+N not_goster|notlarımı oku
+N hava|bugün hava nasıl
+N hava|yağmur yağacak mı
+N hava|dışarısı soğuk mu
+N hava|hava durumu nasıl
+N hava|yarın hava güzel olacak mı
+N hava|kar yağıyor mu
+N hava|şemsiye alsam mı
+N hava|dışarıda hava sıcak mı
